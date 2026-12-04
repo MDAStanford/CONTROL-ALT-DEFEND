@@ -77,11 +77,11 @@ All retained and proposed predictive variables are subject to demonstrated neces
 
 **Decision: GO WITH CONDITIONS**
 
-GRC supports the January 15 launch of Smart Reminders, subject to satisfying the mandatory pre-launch conditions.
+GRC supports the January 15 launch of Smart Reminders, provided all mandatory pre-launch conditions are satisfied and verified before production deployment.
 
 We recognize the potential value to clinics and patients through improved appointment attendance and operational efficiency.
 
-Before launch, we must address outstanding contractual obligations, data retention and usage, patient privacy, vendor security, international access safeguards and predictive model validation.
+Before launch, we must address outstanding contractual obligations, data retention and usage, patient privacy, vendor security, international access safeguards, purpose limitation and predictive model validation.
 
 GRC will collaborate with Product, Legal and PredictAI to satisfy these requirements and support the proposed launch date.
 
