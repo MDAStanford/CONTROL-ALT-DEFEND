@@ -18,7 +18,7 @@
 | Appointment time | REDUCE | General time windows preserve potential predictive value. |
 | Clinic | REDUCE | Pseudonymous clinic IDs support location-specific attendance analysis. |
 | Appointment type | REDUCE | Generalized categories reduce exposure of sensitive medical information. |
-| Appointment date | KEEP | Supports calendar-based attendance analysis; reduce to derived attributes if sufficient. |
+| Appointment date | REDUCE | Reduce to day-of-week and month or season to preserve calendar-based predictive value while minimizing exposure of exact appointment dates. |
 
 ### Additional predictive data
 
