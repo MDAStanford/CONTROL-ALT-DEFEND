@@ -51,8 +51,8 @@ All retained and proposed predictive variables are subject to demonstrated neces
 | --- | --- | --- |
 | 1 | Contractual safeguards | Execute a BAA with PredictAI before transferring PHI. |
 | 2 | Data retention and usage | Establish justified retention limits, deletion requirements and prohibit unauthorized model training. |
-| 3 | SMS privacy | Remove sensitive medical information from reminders and verify recipient contact preferences. |
-| 4 | Data minimization | Implement D1 recommendations before transferring patient data. |
+| 3 | SMS privacy | Remove sensitive medical information from reminders and verify patient SMS opt-in/opt-out preferences. |
+| 4 | Data minimization | Implement D1 data minimization recommendations (removing direct identifiers and free-text notes and reducing appointment and clinic details) before transferring patient data. |
 | 5 | Vendor security and international access | Verify security controls, access restrictions and compliance with applicable geographic contractual requirements. |
 | 6 | Purpose limitation | Prohibit unauthorized commercial use of patient risk scores. |
 | 7 | Model validation | Validate predictive accuracy, reliability and potential bias before deployment. |
