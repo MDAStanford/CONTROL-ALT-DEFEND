@@ -1,6 +1,6 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** In progress — D1 and D2 complete.
+**Status:** In progress — D1–D3 complete.
 
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
@@ -47,7 +47,23 @@ All retained and proposed predictive variables are subject to demonstrated neces
 
 ## D3: Launch conditions
 
-*Pending.*
+### Must be true before January 15
+
+| # | Condition | Requirement |
+| --- | --- | --- |
+| 1 | Contractual safeguards | Execute a BAA with PredictAI before transferring PHI. |
+| 2 | Data retention and usage | Establish justified retention limits, deletion requirements and prohibit unauthorized model training. |
+| 3 | SMS privacy | Remove sensitive medical information from reminders and verify recipient contact preferences. |
+| 4 | Data minimization | Implement D1 recommendations before transferring patient data. |
+| 5 | Vendor security and international access | Verify security controls, access restrictions and compliance with applicable geographic contractual requirements. |
+| 6 | Purpose limitation | Prohibit unauthorized commercial use of patient risk scores. |
+| 7 | Model validation | Validate predictive accuracy, reliability and potential bias before deployment. |
+
+### Can follow within 90 days
+
+| # | Condition | Requirement |
+| --- | --- | --- |
+| 8 | Ongoing assurance and monitoring | Review model performance, validate continued control effectiveness and establish a documented timeline for SOC 2 Type II assurance. |
 
 ## D4: Vendor evidence requests
 
