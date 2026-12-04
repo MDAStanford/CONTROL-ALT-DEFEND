@@ -1,6 +1,6 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** In progress — D1–D3 complete.
+**Status:** In progress — D1–D4 complete.
 
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
@@ -67,7 +67,13 @@ All retained and proposed predictive variables are subject to demonstrated neces
 
 ## D4: Vendor evidence requests
 
-*Pending.*
+| # | Area | Evidence-based question |
+| --- | --- | --- |
+| 1 | Contractual safeguards | Can you provide your proposed BAA, SLA and recent incident response test records demonstrating your ability to meet contractual security, breach notification and recovery obligations? |
+| 2 | Data retention and model training | Can you provide your data retention policy, deletion logs, backup retention and deletion records, and model-training documentation demonstrating how patient data is used, retained and deleted? |
+| 3 | International access | Can you provide data residency documentation, an access control matrix, recent geographic access logs and access restriction configurations demonstrating that patient data is accessed only by authorized personnel from permitted locations? |
+| 4 | Vendor security assurance | Can you provide your existing SOC 2 Type I report, recent penetration test results, vulnerability scan and remediation records, and documented SOC 2 Type II audit engagement and timeline? |
+| 5 | Predictive model validation | Can you provide model accuracy testing results, predictive variable analysis, false-positive and false-negative rates, bias assessments and ongoing model performance records demonstrating the model's accuracy, reliability and fairness? |
 
 ## D5: Note to the Head of Product
 
