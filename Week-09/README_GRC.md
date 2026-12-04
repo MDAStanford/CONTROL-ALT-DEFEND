@@ -1,7 +1,5 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** D1–D5 and bonus complete; final review pending.
-
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
 **Target launch:** January 15, 2027  
