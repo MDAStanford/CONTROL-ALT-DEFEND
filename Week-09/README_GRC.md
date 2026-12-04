@@ -1,6 +1,6 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** In progress — D1 complete.
+**Status:** In progress — D1 and D2 complete.
 
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
@@ -37,7 +37,13 @@ All retained and proposed predictive variables are subject to demonstrated neces
 
 ## D2: Top five risks
 
-*Pending.*
+| Priority | Risk statement | Rating |
+| --- | --- | --- |
+| 1 | Sharing patient PHI with PredictAI without an executed BAA exposes Northwind to unauthorized disclosure, HIPAA noncompliance and contractual liability. | HIGH |
+| 2 | PredictAI's 24-month retention of patient PHI for model improvement creates a risk of unauthorized secondary use, contractual violations and increased breach exposure. | HIGH |
+| 3 | Including sensitive medical information in SMS reminders exposes patient PHI to unauthorized viewing, potentially resulting in privacy violations and loss of patient trust. | HIGH |
+| 4 | International support access to patient PHI without verified safeguards creates a risk of unauthorized disclosure and potential contractual violations. | HIGH — provisional |
+| 5 | Commercializing patient risk scores beyond their authorized purpose creates a risk of contractual violations, patient stigmatization, discriminatory treatment and reputational damage. | HIGH — prospective |
 
 ## D3: Launch conditions
 
