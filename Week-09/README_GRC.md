@@ -1,6 +1,6 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** In progress — D1–D5 complete; bonus pending.
+**Status:** D1–D5 and bonus complete; final review pending.
 
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
@@ -91,7 +91,19 @@ Our objective is to enable a successful launch while protecting patient informat
 
 ## Bonus: Secondary commercial use
 
-*Pending.*
+**Concern:** Marketing's proposal labels individual patients as unreliable based on predictive scores, potentially damaging their reputations and influencing future healthcare decisions. Missed appointments may reflect socioeconomic circumstances, accessibility barriers or shortcomings of the healthcare provider rather than patient reliability.
+
+**Recommendation:** Reject the individual patient labeling proposal but support an alternative commercial offering using aggregated, non-identifying appointment attendance analytics, subject to appropriate authorization.
+
+Potential reporting metrics include:
+
+- Appointment attendance trends by clinic.
+- No-show rates by appointment type.
+- Attendance patterns by day and time.
+- Reminder effectiveness.
+- Provider-level attendance trends.
+
+**Business value:** Generate additional revenue by helping clinics identify operational shortcomings, improve appointment attendance and allocate resources more effectively without stigmatizing individual patients.
 
 ---
 
