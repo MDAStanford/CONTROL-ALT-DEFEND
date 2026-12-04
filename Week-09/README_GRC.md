@@ -14,11 +14,11 @@
 | Patient name | REMOVE | Direct patient identification is unnecessary for prediction. |
 | Date of birth | REMOVE | Predictive necessity has not been established. |
 | Mobile number | REMOVE | Required for SMS delivery, not prediction. |
-| Appointment date | KEEP | Supports calendar-based attendance analysis; reduce to derived attributes if sufficient. |
+| Free-text clinical notes | REMOVE | No established predictive necessity. |
 | Appointment time | REDUCE | General time windows preserve potential predictive value. |
 | Clinic | REDUCE | Pseudonymous clinic IDs support location-specific attendance analysis. |
 | Appointment type | REDUCE | Generalized categories reduce exposure of sensitive medical information. |
-| Free-text clinical notes | REMOVE | No established predictive necessity. |
+| Appointment date | KEEP | Supports calendar-based attendance analysis; reduce to derived attributes if sufficient. |
 
 ### Additional predictive data
 
