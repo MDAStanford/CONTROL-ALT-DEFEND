@@ -1,6 +1,6 @@
 # GRC: The Smart Reminders Launch
 
-**Status:** In progress — D1–D4 complete.
+**Status:** In progress — D1–D5 complete; bonus pending.
 
 **Objective:** Review the privacy and security risks of an AI-powered appointment reminder feature and establish a defensible path to launch.
 
@@ -77,7 +77,17 @@ All retained and proposed predictive variables are subject to demonstrated neces
 
 ## D5: Note to the Head of Product
 
-*Pending.*
+**Decision: GO WITH CONDITIONS**
+
+GRC supports the January 15 launch of Smart Reminders, subject to satisfying the mandatory pre-launch conditions.
+
+We recognize the potential value to clinics and patients through improved appointment attendance and operational efficiency.
+
+Before launch, we must address outstanding contractual obligations, data retention and usage, patient privacy, vendor security, international access safeguards and predictive model validation.
+
+GRC will collaborate with Product, Legal and PredictAI to satisfy these requirements and support the proposed launch date.
+
+Our objective is to enable a successful launch while protecting patient information, maintaining regulatory compliance and preserving customer trust.
 
 ## Bonus: Secondary commercial use
 
