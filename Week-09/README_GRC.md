@@ -38,10 +38,10 @@ All retained and proposed predictive variables are subject to demonstrated neces
 | Priority | Risk statement | Rating |
 | --- | --- | --- |
 | 1 | Sharing patient PHI with PredictAI without an executed BAA exposes Northwind to unauthorized disclosure, HIPAA noncompliance and contractual liability. | HIGH |
-| 2 | PredictAI's 24-month retention of patient PHI for model improvement creates a risk of unauthorized secondary use, contractual violations and increased breach exposure. | HIGH |
+| 2 | PredictAI's standard terms permitting 24-month retention of patient PHI for model improvement conflict with Northwind's existing purpose limitations, creating risks of unauthorized secondary use, contractual violations and increased breach exposure. | HIGH |
 | 3 | Including sensitive medical information in SMS reminders exposes patient PHI to unauthorized viewing, potentially resulting in privacy violations and loss of patient trust. | HIGH |
 | 4 | International support access to patient PHI without verified safeguards creates a risk of unauthorized disclosure and potential contractual violations. | MEDIUM |
-| 5 | Commercializing patient risk scores beyond their authorized purpose creates a risk of contractual violations, patient stigmatization, discriminatory treatment and reputational damage. | MEDIUM |
+| 5 | Commercializing patient risk scores without adequate purpose restrictions and authorization creates a risk of contractual violations, patient stigmatization, discriminatory treatment and reputational damage. | MEDIUM |
 
 ## D3: Launch conditions
 
