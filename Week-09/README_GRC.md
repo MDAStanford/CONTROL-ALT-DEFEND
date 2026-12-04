@@ -99,7 +99,7 @@ Potential reporting metrics include:
 - No-show rates by appointment type.
 - Attendance patterns by day and time.
 - Reminder effectiveness.
-- Provider-level attendance trends.
+- Provider-level attendance trends (apply minimum cohort thresholds and suppress small cells across all reported metrics to reduce re-identification risk).
 
 **Business value:** Generate additional revenue by helping clinics identify operational shortcomings, improve appointment attendance and allocate resources more effectively without stigmatizing individual patients.
 
