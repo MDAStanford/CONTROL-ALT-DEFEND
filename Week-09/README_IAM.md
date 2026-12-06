@@ -66,7 +66,7 @@ Aligned with [Microsoft Entra emergency access account recommendations](https://
 
 **Subject: Update to Your Account Permissions Ahead of Cyber Insurance Renewal**
 
-Hi T. Brennan,
+Hi Ms. Brennan,
 
 Ahead of our December 18 cyber insurance renewal, we audited all 11 Global Administrator accounts and found full tenant-wide admin rights still attached to your account from a 2024 purchase approval.
 
