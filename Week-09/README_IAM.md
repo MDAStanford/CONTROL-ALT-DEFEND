@@ -76,4 +76,14 @@ We recommend removing the administrative permissions added to your account in 20
 
 Upon successful implementation, our broader remediation plan will reduce permanent Global Administrator assignments by 82%, retain two protected emergency accounts and align remaining administrative privileges with business requirements while maintaining operational continuity.
 
+## D5 — Cyber Insurance Renewal
+
+**Response upon successful remediation**
+
+Four accounts retain Global Administrator access or eligibility: two dedicated accounts eligible for JIT activation and two permanently assigned emergency accounts. JIT access requires independent approval, MFA, documented justification and a four-hour maximum activation period, while emergency accounts use distinct phishing-resistant authentication methods (FIDO2 and certificate-based authentication), secure credential storage, restricted authorized use, sign-in monitoring and quarterly testing.
+
+## Bonus — Privileged Account Security
+
+J. Huang's everyday account has a larger attack surface because email, messaging, links and attachments expose it to phishing and account or session compromise. Although MFA provides additional protection, compromise of an active Global Administrator account could expose the entire identity environment. R. Lopez's dedicated administrative identity reduces exposure, while the proposed JIT controls limit the duration of elevated access.
+
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
