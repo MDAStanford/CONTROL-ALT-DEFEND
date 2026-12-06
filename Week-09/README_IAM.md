@@ -66,10 +66,14 @@ Aligned with [Microsoft Entra emergency access account recommendations](https://
 
 ### CEO Message
 
-Our review identified 11 accounts with unrestricted administrative access, creating unnecessary security exposure that must be reduced without disrupting business operations.
+**Subject: Update to Your Account Permissions Ahead of Cyber Insurance Renewal**
 
-We recommend implementing the prioritized remediation plan to address this exposure as quickly as possible while maintaining business continuity.
+Hi T. Brennan,
 
-Upon successful implementation, we expect an 82% reduction in permanent Global Administrator assignments, a 64% reduction in accounts with Global Administrator access or eligibility, and 45% of original accounts reassigned to narrower roles, positioning Northwind Health for its December 18 insurance renewal.
+As part of our December 18 cyber insurance renewal, we reviewed all 11 Global Administrator accounts and identified unnecessary administrative privileges that increase our security exposure.
+
+We recommend removing the administrative permissions added to your account in 2024, while preserving your standard access, email and purchase approval workflows.
+
+Upon successful implementation, our broader remediation plan will reduce permanent Global Administrator assignments by 82%, retain two protected emergency accounts and align remaining administrative privileges with business requirements while maintaining operational continuity.
 
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
