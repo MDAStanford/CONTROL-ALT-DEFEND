@@ -6,9 +6,7 @@
 
 ## D1 — Global Administrator Access Review
 
-### Objective
-
-Eliminate unnecessary Global Administrator privileges, align access with business requirements and maintain operational continuity.
+Cut standing human Global Admins to zero (keeping two cloud-only break-glass accounts and two JIT-eligible admin accounts), move daily operations to least-privilege roles, and migrate the backup service account off legacy password authentication.
 
 | Name / Function | Disposition | Proposed Role | Assignment | Rationale |
 |---|---|---|---|---|
@@ -24,13 +22,13 @@ Eliminate unnecessary Global Administrator privileges, align access with busines
 | T. Brennan — CEO | Remove | Standard User | **Remove** | No administrative requirements. |
 | M. Okafor — External Consultant | Remove | None | **Disable** | Completed engagement; confirm no active engagement before disabling. |
 
-**JIT:** Independent approval, MFA, documented justification and a maximum activation duration of four hours.
+**JIT:** Independent approval, phishing-resistant MFA, ticket justification and a maximum activation duration of four hours.
 
 ## D2 — Break-Glass Design
 
 | Control | Decision |
 |---|---|
-| Emergency accounts | Two |
+| Emergency accounts | Two cloud-only accounts |
 | Role assignment | Permanent active Global Administrator |
 | breakglass01 | Replace personal-phone MFA with FIDO2 security key. |
 | breakglass02 | Separate FIDO2 security key; rotate exposed password and remove spreadsheet credential storage. |
@@ -70,20 +68,20 @@ Aligned with [Microsoft Entra emergency access account recommendations](https://
 
 Hi T. Brennan,
 
-As part of our December 18 cyber insurance renewal, we reviewed all 11 Global Administrator accounts and identified unnecessary administrative privileges that increase our security exposure.
+Ahead of our December 18 cyber insurance renewal, we audited all 11 Global Administrator accounts and found full tenant-wide admin rights still attached to your account from a 2024 purchase approval.
 
-We recommend removing the administrative permissions added to your account in 2024, while preserving your standard access, email and purchase approval workflows.
+Since Global Admin gives attackers a high-value target without helping your day-to-day work, we'd like to strip that admin role while leaving your email, files, and normal purchase approvals untouched.
 
-Upon successful implementation, our broader remediation plan will reduce permanent Global Administrator assignments by 82%, retain two protected emergency accounts and align remaining administrative privileges with business requirements while maintaining operational continuity.
+Confirming this helps us reach zero standing human Global Admins for our renewal form while keeping day-to-day operations uninterrupted.
 
 ## D5 — Cyber Insurance Renewal
 
 **Response upon successful remediation**
 
-Four accounts retain Global Administrator access or eligibility: two dedicated accounts eligible for JIT activation and two permanently assigned emergency accounts. JIT access requires independent approval, MFA, documented justification and a four-hour maximum activation period, while emergency accounts use separate phishing-resistant FIDO2 security keys, secure credential storage, restricted authorized use, sign-in monitoring and quarterly testing.
+Zero human accounts hold standing Global Administrator rights: two dedicated admin accounts require just-in-time (JIT) activation (independent approval, phishing-resistant MFA, ticket justification, four-hour maximum), and two cloud-only break-glass accounts hold permanent access for emergencies. Both break-glass accounts are protected by separate FIDO2 hardware keys in physical safes, carefully scoped Conditional Access exclusions, real-time sign-in notifications, and quarterly access drills.
 
 ## Bonus — Privileged Account Security
 
-J. Huang's everyday account has a larger attack surface because email, messaging, links and attachments expose it to phishing and account or session compromise. Although MFA provides additional protection, compromise of an active Global Administrator account could expose the entire identity environment. R. Lopez's dedicated administrative identity reduces exposure, while the proposed JIT controls limit the duration of elevated access.
+J. Huang reads email, clicks links, and opens chat attachments using an account with active Global Admin rights—a successful adversary-in-the-middle (AiTM) phishing attack or stolen authenticated session could bypass MFA protections and give an attacker tenant-wide access. R. Lopez isolates admin work to a dedicated account, and putting that account behind JIT caps each approved activation at four hours.
 
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
