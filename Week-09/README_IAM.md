@@ -52,4 +52,24 @@ Aligned with [Microsoft Entra emergency access account recommendations](https://
 
 **Recommendation:** Replace Global Administrator with Mail Administrator or narrower permissions, subject to vendor validation. Migrate to secure application-based authentication if supported and verify backup functionality before removing existing privileges.
 
+## D4 — Order of Work and CEO Message
+
+**First week: November 30 – December 4, 2026**
+
+| Priority | Action | Business rationale |
+|---|---|---|
+| 1 | Secure and test both emergency accounts. | Prevent administrative lockout. |
+| 2 | Remove unnecessary CEO privileges and disable former consultant access after confirming no active engagement. | Eliminate unjustified privileges. |
+| 3 | Implement dedicated administrative accounts and JIT access. | Protect privileged access while maintaining IT operations. |
+| 4 | Assign narrower roles and validate functionality. | Reduce excessive privileges without disrupting business operations. |
+| 5 | Validate backup requirements with the vendor before modifying access. | Maintain uninterrupted mailbox backups. |
+
+### CEO Message
+
+Our review identified 11 accounts with unrestricted administrative access, creating unnecessary security exposure that must be reduced without disrupting business operations.
+
+We recommend implementing the prioritized remediation plan to address this exposure as quickly as possible while maintaining business continuity.
+
+Upon successful implementation, we expect an 82% reduction in permanent Global Administrator assignments, a 64% reduction in accounts with Global Administrator access or eligibility, and 45% of original accounts reassigned to narrower roles, positioning Northwind Health for its December 18 insurance renewal.
+
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
