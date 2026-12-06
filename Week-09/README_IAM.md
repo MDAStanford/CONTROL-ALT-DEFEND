@@ -35,7 +35,7 @@ Eliminate unnecessary Global Administrator privileges, align access with busines
 | breakglass01 | Replace personal-phone MFA with FIDO2 security key. |
 | breakglass02 | Certificate-based authentication, subject to existing PKI and MFA configuration; rotate exposed password and remove spreadsheet storage. |
 | Credential storage | Enterprise vault plus secure physical safe storage; ensure independent retrieval. |
-| Authorized personnel | R. Lopez, J. Huang and C. Wong. |
+| Authorized personnel | R. Lopez (IT Manager), J. Huang (Systems Administrator), C. Wong (Security Engineer). |
 | Sign-in policies | Validate exclusions from policies that restrict emergency sign-in. |
 | Monitoring | Immediate notification to Security for every sign-in; review business justification. |
 | Escalation | Suspicious or unauthorized activity triggers an alert and investigation. |
