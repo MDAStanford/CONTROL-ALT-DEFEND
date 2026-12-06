@@ -43,4 +43,13 @@ Eliminate unnecessary Global Administrator privileges, align access with busines
 
 Aligned with [Microsoft Entra emergency access account recommendations](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access). Physical storage guidance specifies separate, secure, fireproof locations.
 
+## D3 — Backup Service Account
+
+**Questions**
+
+1. What are the minimum permissions required to perform nightly mailbox backups?
+2. Who owns and manages the service account, and does the backup application support more secure authentication?
+
+**Recommendation:** Replace Global Administrator with Mail Administrator or narrower permissions, subject to vendor validation. Migrate to secure application-based authentication if supported and verify backup functionality before removing existing privileges.
+
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
