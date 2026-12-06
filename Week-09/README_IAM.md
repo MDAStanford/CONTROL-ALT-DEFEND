@@ -30,17 +30,17 @@ Eliminate unnecessary Global Administrator privileges, align access with busines
 
 | Control | Decision |
 |---|---|
-| Emergency accounts | Two\* |
-| Role assignment | Permanent active Global Administrator\* |
-| breakglass01 | Replace personal-phone MFA with FIDO2 security key\*. |
-| breakglass02 | Certificate-based authentication\*, subject to existing PKI and MFA configuration; rotate exposed password and remove spreadsheet storage. |
-| Credential storage | Enterprise vault plus secure physical safe storage\*; ensure independent retrieval. |
+| Emergency accounts | Two |
+| Role assignment | Permanent active Global Administrator |
+| breakglass01 | Replace personal-phone MFA with FIDO2 security key. |
+| breakglass02 | Certificate-based authentication, subject to existing PKI and MFA configuration; rotate exposed password and remove spreadsheet storage. |
+| Credential storage | Enterprise vault plus secure physical safe storage; ensure independent retrieval. |
 | Authorized personnel | R. Lopez, J. Huang and C. Wong. |
-| Sign-in policies | Validate exclusions from policies that restrict emergency sign-in\*. |
-| Monitoring | Immediate notification to Security for every sign-in\*; review business justification. |
+| Sign-in policies | Validate exclusions from policies that restrict emergency sign-in. |
+| Monitoring | Immediate notification to Security for every sign-in; review business justification. |
 | Escalation | Suspicious or unauthorized activity triggers an alert and investigation. |
-| Testing | Both accounts at least every 90 days\*. |
+| Testing | Both accounts at least every 90 days. |
 
-\* Aligned with [Microsoft Entra emergency access account recommendations](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access). Physical storage guidance specifies separate, secure, fireproof locations.
+Aligned with [Microsoft Entra emergency access account recommendations](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access). Physical storage guidance specifies separate, secure, fireproof locations.
 
 *Fictional Northwind Health cybersecurity case study. Not a production assessment.*
