@@ -12,16 +12,16 @@ Eliminate unnecessary Global Administrator privileges, align access with busines
 
 | Account | Disposition | Proposed Role | Assignment | Rationale |
 |---|---|---|---|---|
-| admin.rlopez | Keep Global Admin | Global Administrator | **JIT** | Dedicated identity for system-wide administration. |
-| j.huang → admin.jhuang | Keep Global Admin | Global Administrator | **JIT** | Require dedicated admin identity before elevation; remove admin rights from everyday account. |
-| admin.cwong | Move to Narrower Role | Security Administrator | **JIT** | Security alerts and policies. |
-| f.diaz | Move to Narrower Role | Billing Administrator | **JIT** | Infrequent billing administration. |
-| p.adeyemi | Move to Narrower Role | Helpdesk Administrator | **Permanent** | Routine password resets; migrate SMS MFA to Authenticator. |
-| s.kim | Move to Narrower Role | Helpdesk Administrator | **Permanent** | Routine password resets; migrate SMS MFA to Authenticator. |
+| admin.rlopez (R. Lopez — IT Manager) | Keep Global Admin | Global Administrator | **JIT** | Dedicated identity for system-wide administration. |
+| j.huang → admin.jhuang (J. Huang — Systems Administrator) | Keep Global Admin | Global Administrator | **JIT** | Require dedicated admin identity before elevation; remove admin rights from everyday account. |
+| admin.cwong (C. Wong — Security Engineer) | Move to Narrower Role | Security Administrator | **JIT** | Security alerts and policies. |
+| f.diaz (F. Diaz — Finance) | Move to Narrower Role | Billing Administrator | **JIT** | Infrequent billing administration. |
+| p.adeyemi (P. Adeyemi — Help Desk) | Move to Narrower Role | Helpdesk Administrator | **Permanent** | Routine password resets; migrate SMS MFA to Authenticator. |
+| s.kim (S. Kim — Help Desk) | Move to Narrower Role | Helpdesk Administrator | **Permanent** | Routine password resets; migrate SMS MFA to Authenticator. |
 | breakglass01 | Keep Global Admin | Global Administrator | **Permanent** | Primary emergency access. |
 | breakglass02 | Keep Global Admin | Global Administrator | **Permanent** | Redundant emergency access. |
-| t.brennan | Remove | Standard User | **Remove** | No administrative requirements. |
-| m.okafor-ext | Remove | None | **Disable** | Completed engagement; confirm no active engagement before disabling. |
+| t.brennan (T. Brennan — CEO) | Remove | Standard User | **Remove** | No administrative requirements. |
+| m.okafor-ext (M. Okafor — External Consultant) | Remove | None | **Disable** | Completed engagement; confirm no active engagement before disabling. |
 | svc-backup365 | Move to Narrower Role | Mail Administrator (provisional) | **Pending** | Retain existing access until D3 validates minimum permissions and scoped modern authentication. |
 
 **JIT:** Independent approval, MFA, documented justification and a maximum activation duration of four hours.
