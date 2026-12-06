@@ -12,7 +12,7 @@ Weekly security scenario responses demonstrating Identity & Access Management (I
 | 06 — ClinicConnect Video / Third-Party Risk | — | [README_GRC](Week-06/README_GRC.md) | Published |
 | 07 — The $90,000 Security Budget | — | [README_GRC](Week-07/README_GRC.md) | Published |
 | 08 — The Policy Nobody Follows | — | [README_GRC](Week-08/README_GRC.md) | Published |
-| 09 — Too Many Keys to the Kingdom / The Smart Reminders Launch | [README_IAM](Week-09/README_IAM.md) | [README_GRC](Week-09/README_GRC.md) | IAM D1–D4 complete; GRC D1–D5 and bonus complete; final review pending |
+| 09 — Too Many Keys to the Kingdom / The Smart Reminders Launch | [README_IAM](Week-09/README_IAM.md) | [README_GRC](Week-09/README_GRC.md) | IAM D1–D5 and bonus complete; GRC D1–D5 and bonus complete; final review pending |
 
 ## Structure
 
