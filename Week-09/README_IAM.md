@@ -6,6 +6,10 @@
 
 ## D1 — Global Administrator Access Review
 
+### Objective
+
+Eliminate unnecessary Global Administrator privileges, align access with business requirements and maintain operational continuity.
+
 | Account | Disposition | Proposed Role | Assignment | Rationale |
 |---|---|---|---|---|
 | admin.rlopez | Keep Global Admin | Global Administrator | **JIT** | Dedicated identity for system-wide administration. |
