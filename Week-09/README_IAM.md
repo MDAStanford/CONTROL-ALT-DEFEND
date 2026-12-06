@@ -35,19 +35,7 @@ The backup account temporarily retains existing access. Mail Administrator with 
 - Documented business justification.
 - Maximum activation duration of four hours.
 
-### 4. Global Administrator Reduction
-
-| Assignment | Current | Interim | Target |
-|---|---:|---:|---:|
-| Permanent | 11 | 3 | 2 |
-| JIT | 0 | 2 | 2 |
-| **Total** | **11** | **5** | **4** |
-
-**Target reduction in standing Global Administrator privileges: 81.8%.**
-
-Final reduction is contingent upon backup service account remediation.
-
-### 5. Outstanding Remediation
+### 4. Outstanding Remediation
 
 | Account | Required Action |
 |---|---|
@@ -59,7 +47,7 @@ Final reduction is contingent upon backup service account remediation.
 | breakglass02 | Remediate credential storage, MFA and sign-in policy exclusions. |
 | svc-backup365 | Validate provisional Mail Administrator target and scoped modern authentication against vendor requirements before modifying access (D3). |
 
-### 6. Conclusion
+### 5. Conclusion
 
 Administrative privileges are assigned according to business requirements rather than organizational seniority.
 
