@@ -21,7 +21,7 @@
 
 | Case | Possible incident | Escalation | Why urgent |
 |---|---|---|---|
-| 1 — Leah | **YES — Pending investigation.** Both accounts recorded sign-ins; validate ownership and usage. | Security/SOC, IAM, Billing manager. | Investigate immediately. Duplicate account remediation may be deferred until January only if legitimate usage is verified, interim safeguards are implemented and management accepts residual risk. Contain immediately if unauthorized activity is identified. |
+| 1 — Leah | **YES — Pending investigation.** Both accounts recorded sign-ins; validate ownership and usage. | Security/SOC, IAM, Billing manager. | Investigate immediately. Verify ownership and legitimate use of both accounts, review permissions and remove unnecessary access, monitor both accounts for unusual activity, and assign an accountable remediation owner and January deadline. Defer duplicate-account remediation only if these interim safeguards are implemented and management accepts residual risk. Contain immediately if unauthorized activity is identified. |
 | 2 — Dan | **YES — Pending investigation.** Unauthorized administrative privileges; review privileged activity since December 1. | IT manager, Security/SOC, IAM, HR. | Immediately revoke Server-Admins membership under an approved freeze exception and correct the HR job code. Defer automation redesign until January. |
 | 3 — Omar | **YES — Confirmed unauthorized activity.** A 2.1 GB download occurred after dismissal; external transfer and breach status remain undetermined. | Security/SOC, IAM, HR, Legal, Privacy Officer, Billing data owner. | Highest priority: initiate incident response, preserve evidence, verify complete access revocation and investigate downloaded data. Authorize an emergency automation change for immediate dismissal, with expedited approval, testing and validation. |
 | 4 — Priya | **YES — Potential unauthorized activity.** Confirmed separation of duties violation; no evidence of misuse or fraud. Review transactions since November 23. | Finance and Billing managers, IAM, Security/SOC, Internal Audit. | Immediately remove conflicting Billing permissions under an approved freeze exception. Defer mover automation redesign until January. |
@@ -101,7 +101,9 @@ Our IAM review identified five high-risk lifecycle control failures:
 
 We recommend addressing immediate security risks and collaborating with HR, IAM, Security and Procurement to develop a formal identity lifecycle governance framework as soon as possible.
 
-While we cannot eliminate every error, standardized procedures, defined accountability, validation controls and ongoing monitoring can reduce their frequency and impact.
+We cannot eliminate every error, but standardized procedures, accountability, validation and monitoring can reduce their frequency and impact.
+
+Please designate an HR representative by December 18 to coordinate interim controls and January governance planning.
 
 ## Bonus — Employee ID vs. Email Address
 
