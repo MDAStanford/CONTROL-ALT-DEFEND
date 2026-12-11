@@ -73,11 +73,13 @@ Assign metric owners and review exceptions to closure.
 
 ## D5 — Message to HR (100 words maximum)
 
-Our IAM review identified duplicate accounts, unauthorized administrative access and data downloads after dismissal.
+Our recent IAM review identified duplicate accounts, unauthorized administrative access and data downloads after dismissal.
 
-Please adopt a validated, timely HR-to-IAM notification process for employment changes. Confirm employee IDs, current job codes and effective dates before sending updates, and send immediate dismissal alerts without waiting for the nightly sync.
+We would appreciate HR's partnership in establishing a validated, timely notification process for employment changes. Confirming employee IDs, current job codes and effective dates, along with immediate dismissal notifications, would help us reduce errors and strengthen security.
 
-Please confirm by December 18 that HR can implement this process.
+Could you please confirm by December 18 whether HR can support this initiative?
+
+Thank you for your collaboration.
 
 ## Bonus — Employee ID vs. Email Address
 
