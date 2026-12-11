@@ -47,11 +47,11 @@ The following assessments distinguish observed control failures from suspected u
 
 | Lifecycle | Mandatory controls |
 |---|---|
-| **Joiner and rehire** | Use permanent, non-reassignable employee IDs; prevent duplicate accounts; validate current HR data and rehire access; enforce least privilege and privileged-access approval; escalate conflicting records; verify and document provisioning outcomes. |
-| **Mover** | Require HR-authorized transfers and manager approval; review existing access; remove obsolete permissions; enforce SoD before granting new access; verify resulting access. |
+| **Joiner and rehire** | Use permanent HR employee IDs that are never reused; prevent duplicate accounts; validate current HR data and rehire access; enforce least privilege and privileged-access approval; escalate conflicting records; verify and document account and access changes. |
+| **Mover** | Require HR-authorized transfers and manager approval; review existing access; remove obsolete permissions; prevent conflicting duties (such as creating invoices and approving payments) before granting new access; verify resulting access. |
 | **Leaver** | Validate termination dates and times; distinguish scheduled departures from immediate dismissals; require priority notification and immediate account and session revocation for dismissals; verify completion, escalate failures and preserve audit evidence. |
-| **Contractor** | Require an accountable sponsor, approved least-privilege access and mandatory expiration dates; establish Procurement-to-IAM notifications for expirations, extensions and early terminations; automate account and session revocation unless an extension is authorized; conduct periodic access reviews. |
-| **Leave of absence** | Require HR authorization; suspend access and revoke sessions; retain memberships according to policy; validate permissions before authorized reactivation; document changes. |
+| **Contractor** | Require an accountable sponsor, approved least-privilege access and mandatory expiration dates; establish Procurement-to-IAM notifications for expirations, extensions and early terminations; automatically disable accounts and end active sessions unless an extension is authorized; conduct periodic access reviews. |
+| **Leave of absence** | Require HR authorization; suspend access and revoke sessions; retain memberships according to policy; validate permissions before restoring access with HR approval; document changes. |
 
 ### Governance and change freeze
 
@@ -63,8 +63,8 @@ Address immediate security exposures now. Authorize the emergency automation cha
 |---|---|
 | Duplicate identities | Identity integrity |
 | Unapproved privileged access | Least privilege |
-| Termination-to-revocation time | Timely deprovisioning |
-| SoD conflicts and failed access removals | Financial integrity and access governance |
+| Termination-to-revocation time | Timely access removal |
+| Conflicting duties and failed access removals | Financial integrity and access governance |
 | Contractors past expiration | Third-party access governance |
 | Failed lifecycle events | Automation reliability |
 
@@ -72,19 +72,11 @@ Assign metric owners and review exceptions to closure.
 
 ## D5 — Message to HR (100 words maximum)
 
-Our IAM review identified five high-risk lifecycle control failures:
+Our IAM review identified unauthorized administrative access, duplicate accounts and data downloads after dismissal.
 
-- Duplicate employee accounts following a name change.
-- Unauthorized administrative privileges upon rehire.
-- Delayed access revocation following dismissal.
-- Conflicting permissions following an internal transfer.
-- Continued contractor access following contract expiration.
+The single change that would help most is a validated HR-to-IT notification process for employment changes. Confirm permanent employee IDs, current job codes and effective dates before sending updates, and notify IAM immediately of dismissals rather than waiting for the nightly sync.
 
-We recommend addressing immediate security risks and collaborating with HR, IAM, Security and Procurement to develop a formal identity lifecycle governance framework as soon as possible.
-
-We cannot eliminate every error, but standardized procedures, accountability, validation and monitoring can reduce their frequency and impact.
-
-Please designate an HR representative by December 18 to coordinate interim controls and January governance planning.
+Please designate an HR partner by December 18 to establish this process.
 
 ## Bonus — Employee ID vs. Email Address
 
