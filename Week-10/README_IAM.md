@@ -32,18 +32,16 @@
 
 ## D3 — Root Causes
 
-The failures are not six independent mistakes. They expose weaknesses in **identity correlation, authoritative HR data, lifecycle event handling, entitlement reconciliation and access-expiration controls**. These are proposed root causes based on the case evidence; the specific integration defects require technical validation.
+The following assessments distinguish observed control failures from suspected underlying causes. Validation is required before assigning definitive root causes.
 
-| Case | Likely root cause | Failed control | Required validation |
-|---|---|---|---|
-| 1 — Leah | The update workflow appears to use a mutable attribute (name/email) rather than a persistent person identifier to match an existing identity. | Unique identity correlation and duplicate-account detection. | Compare HR employee ID, directory object IDs, provisioning mappings and both accounts' sign-in histories. |
-| 2 — Dan | An obsolete HR job code was treated as authoritative when the rehire workflow assigned a privileged RBAC group. | HR-data validation, least-privilege role mapping and privileged-access approval. | Trace the job-code source, RBAC rule, approval history and actual privileged actions. |
-| 3 — Omar | The leaver workflow relied on scheduled processing instead of a time-sensitive dismissal event. | Immediate termination trigger, session revocation and deprovisioning verification. | Examine event timestamps, queue and automation execution records, account status and download logs. |
-| 4 — Priya | The mover process granted new access but did not recalculate and remove access inherited from the former position. | Role reconciliation, separation-of-duties (SoD) checks and periodic access review. | Review old/new role assignments, entitlements, SoD rules and financial transactions. |
-| 5 — Contractor | The joiner process permitted a nonemployee account without a mandatory end date, owner or enforced expiration review. | Time-bound third-party access and contract-to-identity reconciliation. | Compare contract dates, account sponsorship, extension records and post-expiration sign-ins. |
-| 6 — Maria | No failure evidenced: the leave workflow disabled access and retained entitlements under policy. | No failed control identified. | Confirm the leave status, HR authorization and return-to-work process; do not treat retained memberships alone as a violation. |
-
-**Systemic finding:** Automation can execute exactly as configured and still produce unsafe outcomes when source data or business rules are wrong. A successful provisioning job is not proof of authorized access. Controls must test the **resulting identity, privileges and access state**, not just whether the workflow ran.
+| Case | Proposed root cause | Validation required |
+|---|---|---|
+| 1 — Leah | Incorrect automation logic combined with inadequate duplicate-account validation allowed a second active identity to be created following an employee name change. | Review automation logic and identity-matching criteria to confirm the underlying technical cause. |
+| 2 — Dan | Outdated HR job data, inadequate rehire validation and ineffective privileged-access approval controls resulted in unauthorized administrative access. | Review HR job-code records, rehire procedures and privileged-access approval records to determine whether controls were absent, inadequate or bypassed. |
+| 3 — Omar | Inadequate automation logic for immediate dismissals, potentially compounded by ineffective HR-to-IAM priority notification procedures, resulted in unauthorized access for 8 hours and 59 minutes following termination. | Review HR notification records, event timestamps and automation logic to determine whether the failure originated with communication, automation or both. |
+| 4 — Priya | Inadequate mover automation logic, ineffective separation-of-duties validation and inadequate post-provisioning review allowed obsolete Billing permissions to coexist with newly assigned Finance permissions. | Review mover automation rules, SoD policies and post-provisioning access review records. |
+| 5 — Contractor | Inadequate provisioning and deprovisioning controls, potentially compounded by insufficient account ownership and ineffective Procurement-to-IAM communication, allowed contractor access to remain active beyond the authorized contractual engagement. | Review contractor sponsorship records, contract expiration dates, Procurement notifications and IAM lifecycle automation rules. |
+| 6 — Maria | None identified. Automation operated in accordance with established HR policy. No control failure or security incident was identified. | No corrective action required. |
 
 ## D4 — Revised Lifecycle Rules
 
