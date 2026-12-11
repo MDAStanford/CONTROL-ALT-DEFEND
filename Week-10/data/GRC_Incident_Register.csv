@@ -1,0 +1,5 @@
+incident_id,incident,discovery_date,patient_records_involved,report_links,unknown_ip_links,patients_on_unknown_ip_reports,verdict,notification_deadline
+A,Stolen laptop,2026-12-03,2300,,,,,
+B,Wrong clinic,2026-12-04,38,,,,,
+C,Former partner,2026-12-07,1,,,,,
+D,Public report links,2026-12-05,1140,17,4,412,,
