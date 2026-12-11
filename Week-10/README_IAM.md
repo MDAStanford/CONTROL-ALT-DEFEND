@@ -91,7 +91,17 @@ The following assessments distinguish observed control failures from suspected u
 
 ## D5 — Message to HR (100 words maximum)
 
-> The IAM review found five high-risk lifecycle exceptions, primarily involving identity matching, outdated HR job data, delayed termination, access accumulation and contractor expiration. Please partner with IAM to validate unique employee IDs, job codes, effective dates, manager approvals and contract end dates. Security is handling immediate exposure, including the post-dismissal download and unauthorized privileged access. We recommend a priority notification process for immediate dismissals, plus verified access reconciliation after every role change. Maria's leave was processed according to policy and requires no correction. We can schedule permanent workflow improvements for January while documenting interim controls.
+Our IAM review identified five high-risk lifecycle control failures:
+
+- Duplicate employee accounts following a name change.
+- Unauthorized administrative privileges upon rehire.
+- Delayed access revocation following dismissal.
+- Conflicting permissions following an internal transfer.
+- Continued contractor access following contract expiration.
+
+We recommend addressing immediate security risks and collaborating with HR, IAM, Security and Procurement to develop a formal identity lifecycle governance framework as soon as possible.
+
+While we cannot eliminate every error, standardized procedures, defined accountability, validation controls and ongoing monitoring can reduce their frequency and impact.
 
 ## Bonus — Employee ID vs. Email Address
 
