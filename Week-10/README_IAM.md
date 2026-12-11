@@ -19,7 +19,7 @@
 
 ## D2 — Urgent Security Incidents and Freeze Exceptions
 
-| Case | Possible incident | Escalation | Why urgent |
+| Case | Possible security incident? | Escalation | Why urgent |
 |---|---|---|---|
 | 1 — Leah | **YES — Pending investigation.** Both accounts recorded sign-ins; validate ownership and usage. | Security/SOC, IAM, Billing manager. | Investigate immediately. Verify ownership and legitimate use of both accounts, review permissions and remove unnecessary access, monitor both accounts for unusual activity, and assign an accountable remediation owner and January deadline. Defer duplicate-account remediation only if these interim safeguards are implemented and management accepts residual risk. Contain immediately if unauthorized activity is identified. |
 | 2 — Dan | **YES — Pending investigation.** Unauthorized administrative privileges; review privileged activity since December 1. | IT manager, Security/SOC, IAM, HR. | Immediately revoke Server-Admins membership under an approved freeze exception and correct the HR job code. Defer automation redesign until January. |
