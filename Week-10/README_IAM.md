@@ -21,27 +21,28 @@
 
 | Case | Possible security incident? | Escalation | Why urgent |
 |---|---|---|---|
-| 1 — Leah | **YES — Pending investigation.** Both accounts recorded sign-ins; validate ownership and usage. | Security/SOC, IAM, Billing manager. | Investigate immediately. Verify ownership and legitimate use of both accounts, review permissions and remove unnecessary access, monitor both accounts for unusual activity, and assign an accountable remediation owner and January deadline. Defer duplicate-account remediation only if these interim safeguards are implemented and management accepts residual risk. Contain immediately if unauthorized activity is identified. |
+| 1 — Leah | **YES — Pending investigation.** Both accounts recorded sign-ins; validate ownership and usage. | Security/SOC, IAM, Billing manager. | Investigate immediately, preserve sign-in logs and verify account ownership and dependencies. Disable the duplicate account and update the original identity once verified; revoke duplicate-account sessions. Monitor both accounts until cleanup is complete. Defer only the permanent identity-matching rule redesign until January. |
 | 2 — Dan | **YES — Pending investigation.** Unauthorized administrative privileges; review privileged activity since December 1. | IT manager, Security/SOC, IAM, HR. | Immediately revoke Server-Admins membership under an approved freeze exception and correct the HR job code. Defer automation redesign until January. |
 | 3 — Omar | **YES — Confirmed unauthorized activity.** A 2.1 GB download occurred after dismissal; external transfer and breach status remain undetermined. | Security/SOC, IAM, HR, Legal, Privacy Officer, Billing data owner. | Highest priority: initiate incident response, preserve evidence, verify complete access revocation and investigate downloaded data. Authorize an emergency automation change for immediate dismissal, with expedited approval, testing and validation. |
 | 4 — Priya | **YES — Potential unauthorized activity.** Confirmed separation of duties violation; no evidence of misuse or fraud. Review transactions since November 23. | Finance and Billing managers, IAM, Security/SOC, Internal Audit. | Immediately remove conflicting Billing permissions under an approved freeze exception. Defer mover automation redesign until January. |
 | 5 — Contractor | **YES — Confirmed post-contract authentication.** Investigate the extent of unauthorized access and activity. | Security/SOC, IAM, Procurement, business sponsor, GRC; Legal and Privacy as warranted. | Immediately disable account, revoke sessions, investigate activity and reconcile all contractor accounts against active contracts. Defer permanent provisioning and expiration controls until January. |
 | 6 — Maria | **NO.** Automation operated according to established HR policy. | None required. | No further action required. |
 
-**Business rationale:** The production change freeze cannot justify continued unauthorized access or delay necessary incident response. Distinguish immediate containment and investigation from permanent automation improvements. Omar is the highest priority and the only case requiring an emergency automation change. Leah's conditional deferral is subject to investigation findings and documented risk acceptance; the D1 corrective action remains the intended end state.
+**Business rationale:** The production change freeze cannot justify continued unauthorized access or delay necessary incident response. Distinguish immediate containment and investigation from permanent automation improvements. Omar is the highest priority and the only case requiring an emergency automation change. Leah's account cleanup occurs this week once ownership and dependencies are verified; only the permanent rule redesign is deferred.
 
 ## D3 — Root Causes
 
-The following assessments distinguish observed control failures from suspected underlying causes. Validation is required before assigning definitive root causes.
+Five systemic rule flaws are established by the scenario. Additional contributing process failures require validation.
 
-| Case | Proposed root cause | Validation required |
+| Systemic flaw | Affected case | Required correction |
 |---|---|---|
-| 1 — Leah | Incorrect automation logic combined with inadequate duplicate-account validation allowed a second active identity to be created following an employee name change. | Review automation logic and identity-matching criteria to confirm the underlying technical cause. |
-| 2 — Dan | Outdated HR job data, inadequate rehire validation and ineffective privileged-access approval controls resulted in unauthorized administrative access. | Review HR job-code records, rehire procedures and privileged-access approval records to determine whether controls were absent, inadequate or bypassed. |
-| 3 — Omar | Inadequate automation logic for immediate dismissals, potentially compounded by ineffective HR-to-IAM priority notification procedures, resulted in unauthorized access for 8 hours and 59 minutes following termination. | Review HR notification records, event timestamps and automation logic to determine whether the failure originated with communication, automation or both. |
-| 4 — Priya | Inadequate mover automation logic, ineffective separation-of-duties validation and inadequate post-provisioning review allowed obsolete Billing permissions to coexist with newly assigned Finance permissions. | Review mover automation rules, SoD policies and post-provisioning access review records. |
-| 5 — Contractor | Inadequate provisioning and deprovisioning controls, potentially compounded by insufficient account ownership and ineffective Procurement-to-IAM communication, allowed contractor access to remain active beyond the authorized contractual engagement. | Review contractor sponsorship records, contract expiration dates, Procurement notifications and IAM lifecycle automation rules. |
-| 6 — Maria | None identified. Automation operated in accordance with established HR policy. No control failure or security incident was identified. | No corrective action required. |
+| Email-based identity matching | #1 — Leah | Match by permanent employee ID and check for existing accounts. |
+| Automatic access based on unvalidated job codes | #2 — Dan | Validate current roles on rehire and require separate administrative-access approval. |
+| Fixed end-of-day termination schedule | #3 — Omar | Bypass scheduled processing for immediate dismissals. Verify HR notification timing separately. |
+| Add-only department access rules | #4 — Priya | Remove obsolete access and check for conflicting duties before granting new permissions. |
+| Optional contractor expiration dates | #5 — Contractor | Require expiration dates, automatic access removal and Procurement notifications. |
+
+**#6 — Maria:** No rule failure; the automation followed approved leave policy.
 
 ## D4 — Revised Lifecycle Rules
 
@@ -49,8 +50,8 @@ The following assessments distinguish observed control failures from suspected u
 |---|---|
 | **Joiner and rehire** | Use permanent HR employee IDs that are never reused; prevent duplicate accounts; validate current HR data and rehire access; enforce least privilege and privileged-access approval; escalate conflicting records; verify and document account and access changes. |
 | **Mover** | Require HR-authorized transfers and manager approval; review existing access; remove obsolete permissions; prevent conflicting duties (such as creating invoices and approving payments) before granting new access; verify resulting access. |
-| **Leaver** | Validate termination dates and times; distinguish scheduled departures from immediate dismissals; require priority notification and immediate account and session revocation for dismissals; verify completion, escalate failures and preserve audit evidence. |
-| **Contractor** | Require an accountable sponsor, approved least-privilege access and mandatory expiration dates; establish Procurement-to-IAM notifications for expirations, extensions and early terminations; automatically disable accounts and end active sessions unless an extension is authorized; conduct periodic access reviews. |
+| **Leaver** | Validate termination dates and times. For immediate dismissals, HR sends an urgent notification; IAM bypasses the 23:00 nightly sync and 23:59 disablement schedule, disables accounts immediately and revokes active sessions and tokens. Verify completion, escalate failures and preserve audit evidence. |
+| **Contractor** | Require an accountable sponsor, approved least-privilege access and mandatory expiration dates; establish Procurement-to-IAM notifications for expirations, extensions and early terminations; automatically disable accounts and end active sessions at contract expiration unless an extension is authorized; conduct periodic access reviews. |
 | **Leave of absence** | Require HR authorization; suspend access and revoke sessions; retain memberships according to policy; validate permissions before restoring access with HR approval; document changes. |
 
 ### Governance and change freeze
@@ -72,17 +73,17 @@ Assign metric owners and review exceptions to closure.
 
 ## D5 — Message to HR (100 words maximum)
 
-Our IAM review identified unauthorized administrative access, duplicate accounts and data downloads after dismissal.
+Our IAM review identified duplicate accounts, unauthorized administrative access and data downloads after dismissal.
 
-The single change that would help most is a validated HR-to-IT notification process for employment changes. Confirm permanent employee IDs, current job codes and effective dates before sending updates, and notify IAM immediately of dismissals rather than waiting for the nightly sync.
+Please adopt a validated, timely HR-to-IAM notification process for employment changes. Confirm employee IDs, current job codes and effective dates before sending updates, and send immediate dismissal alerts without waiting for the nightly sync.
 
-Please designate an HR partner by December 18 to establish this process.
+Please confirm by December 18 that HR can implement this process.
 
 ## Bonus — Employee ID vs. Email Address
 
 | Case | Benefit of permanent employee ID |
 |---|---|
-| Leah | Helps prevent duplicate identities caused by name or email changes when correctly enforced. |
-| Dan | Supports accurate identity matching upon rehire. Current job-code validation remains necessary to prevent excessive privileges. |
+| #1 — Leah | Prevents a second account after a name or email change when the matching rule is correctly enforced. |
+| #2 — Dan | Preserves identity continuity on rehire and prevents treating a returning employee as a different person. Current job-code validation and administrative-access approval are still required; employee ID alone would not prevent the excessive privileges observed. |
 
 **Conclusion:** Employee IDs establish identity. Authorization controls determine appropriate access. Both are essential.
