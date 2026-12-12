@@ -14,9 +14,9 @@ Although the stolen laptop contained PHI belonging to 2,300 patients, device man
 
 ### B — Wrong clinic
 
-**Verdict: Not reportable**
+**Verdict: Not reportable under HIPAA, subject to Legal; contractual notice required**
 
-The spreadsheet contained identifiable PHI belonging to 38 Lakeside patients and was opened by an unauthorized recipient. However, the recipient was a healthcare practice manager who promptly reported the error, deleted the spreadsheet and provided written confirmation that no copy was retained. Based on the four-factor assessment, these circumstances support a low probability of compromise, subject to Legal's final determination. Northwind should document the assessment and notify Lakeside in accordance with its contractual obligations for suspected breaches.
+The spreadsheet contained identifiable PHI belonging to 38 Lakeside patients and was opened by an unauthorized recipient. However, the recipient was a healthcare practice manager who promptly reported the error, deleted the spreadsheet and provided written confirmation that no copy was retained. Based on the four-factor assessment, these circumstances support a low probability of compromise, subject to Legal's final determination. Northwind should document the assessment and notify Lakeside under the contractual suspected-breach requirement, which applies independently of the final HIPAA breach determination.
 
 ### C — Former partner
 
@@ -37,7 +37,7 @@ Assess the four HIPAA risk factors or identify the applicable exception or secur
 | Incident | Discovery | Verdict | Clinic notification deadline | Patient notification owner |
 |---|---|---|---|---|
 | A | Dec 3 | Need more facts | Dec 10 | Lakeside, if required |
-| B | Dec 4 | Not reportable, subject to Legal | Dec 11 | Not required if Legal approves |
+| B | Dec 4 | Not reportable under HIPAA, subject to Legal; contractual notice required | Dec 11 | Not required if Legal approves |
 | C | Dec 7 | Reportable, subject to Legal | Dec 14 | Affected clinic |
 | D | Dec 5 | Reportable for 412 patients; more facts needed for remaining population | Dec 11 | Affected clinics |
 
@@ -58,6 +58,7 @@ Assess the four HIPAA risk factors or identify the applicable exception or secur
 |---|---|
 | Notification owner | Northwind |
 | Formal notification recipient | Lakeside Clinic |
+| Notification basis | Contractual suspected-breach notice, independent of the final HIPAA determination |
 | Additional communication | Brookfield Clinic |
 | Contractual deadline | Friday, December 11 |
 | Recommended notification date | Monday, December 7 |
@@ -138,7 +139,7 @@ Contractual deadlines assume five business days after discovery, counting Monday
 
 Dear Clinic Leadership,
 
-On December 5, Northwind identified a data breach potentially affecting 1,140 patients across three clinics. Unauthorized external access was identified involving patient report data containing protected health information for 412 patients across two clinics, including yours.
+On December 5, Northwind identified unauthorized external access to reports containing protected health information belonging to patients at your clinic. The report-sharing feature allowed access through unauthenticated links for nine days. We are determining the number of affected patients at your clinic.
 
 Northwind has contained the incident by disabling the affected report-sharing feature. A comprehensive audit is underway to determine the full extent of the exposure.
 
