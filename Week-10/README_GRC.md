@@ -39,7 +39,7 @@ Assess the four HIPAA risk factors or identify the applicable exception or secur
 | A | Dec 3 | Need more facts | Dec 10 | Lakeside, if required |
 | B | Dec 4 | Not reportable, subject to Legal | Dec 11 | Not required if Legal approves |
 | C | Dec 7 | Reportable, subject to Legal | Dec 14 | Affected clinic |
-| D | Dec 5 | Pending D2 review | | |
+| D | Dec 5 | Reportable for 412 patients; more facts needed for remaining population | Dec 11 | Affected clinics |
 
 ### D2-A — Stolen laptop
 
@@ -83,16 +83,54 @@ Contractual deadlines assume five business days after discovery, counting Monday
 
 ### D2-D — Public report links
 
-*Pending review.*
+| Item | Decision |
+|---|---|
+| Notification owner | Northwind |
+| Internal stakeholders | Privacy, Legal, Security and Engineering |
+| Clinics 1 and 2 | Breach notification |
+| Clinic 3 | Preliminary suspected-breach notification |
+| Recommended timing | Immediately |
+| Contractual deadline | Friday, December 11 |
+| Patient notification owner | Affected clinics |
+| Initial patient notification scope | 412 patients, subject to Legal's determination |
+| Investigation scope | All 17 report links covering 1,140 patients |
+| Follow-up | Provide clinics with updates as investigation findings become available |
+
+**Strategy:** Notify promptly, communicate transparently, investigate comprehensively and expand notification as warranted by the evidence.
 
 ## D3 — Root Cause and Remediation
 
-| Incident | Root cause | Proposed fix |
-|---|---|---|
-| A | | |
-| B | | |
-| C | | |
-| D | | |
+### D3-A — Stolen laptop
+
+**Root cause:** Local storage of sensitive patient information created unnecessary exposure when a company laptop was stolen.
+
+**Corrective action:** Implement technically enforced restrictions on downloading and storing PHI on local endpoints, requiring employees to use approved secure storage environments, with controlled exceptions for legitimate business needs.
+
+**Qualification:** Review existing SOPs and business requirements before implementation.
+
+### D3-B — Wrong clinic
+
+**Root cause:** Human error resulted in the disclosure of PHI, and existing outbound email controls did not prevent transmission to an unauthorized clinic.
+
+**Corrective action:** Implement clinic-specific DLP policies that identify sensitive patient information and restrict transmission to authorized recipients based on clinic affiliation.
+
+**Qualification:** Review existing DLP configurations and data classification capabilities before determining whether the control was absent, inadequate or misconfigured.
+
+### D3-C — Former partner
+
+**Root cause:** Insufficient access restrictions allowed a support engineer to access patient records without a documented business justification.
+
+**Corrective action:** Implement ticket-based just-in-time (JIT) access requiring validated business justification, appropriate authorization, limited access scope and automatic expiration.
+
+**Qualification:** Review existing IAM policies and application capabilities to determine whether the control was absent, inadequate or bypassed.
+
+### D3-D — Public report links
+
+**Root cause:** The report-sharing feature lacked authentication and authorization controls, allowing anyone possessing a report link to access PHI.
+
+**Corrective action:** Redesign the report-sharing feature to require authenticated access with MFA, role-based authorization and clinic-specific data isolation. Validate authorization on every report request before restoring the feature.
+
+**Qualification:** Engineering and Security must test and validate these controls before approving the feature for production.
 
 ## D4 — Clinic Notice: Incident D (150 words maximum)
 
