@@ -2,7 +2,18 @@
 
 **Organization:** Northwind Health (simulated case study)  
 **Review Date:** December 7, 2026  
-**Status:** Case study complete; executive dashboard pending
+**Status:** Case study complete; executive dashboard published
+
+## Executive Dashboard | Privacy Risk & Breach Response
+
+This interactive Tableau dashboard translates the Week 10 GRC assessment into executive-level reporting on patient records involved, breach determinations, contractual notification deadlines and remediation priorities.
+
+**[View Interactive Tableau Dashboard](https://public.tableau.com/views/NorthwindHealthWeek10PrivacyRiskBreachResponse/Dashboard1)**
+
+- 4 privacy incidents; 3,479 incident-associated patient records; 2 breach notifications recommended, subject to Legal.
+- Incident D: 36.1% (412 of 1,140 patients) were covered by reports with recorded external access; the remaining 728 require continued investigation.
+
+[Source dataset](data/GRC_Incident_Register.csv) · [Dashboard workspace](dashboards/README.md)
 
 ## D1 — Breach Determinations
 
@@ -181,6 +192,3 @@ GRC recommends prioritizing remediation of the identified control weaknesses. We
 
 **Conclusion:** Northwind should independently validate the engineer's explanation before reaching a determination regarding employee misconduct. A legitimate billing issue alone does not establish that the engineer was authorized to access the patient's record.
 
-## Executive Dashboard
-
-[Source dataset](data/GRC_Incident_Register.csv) · [Dashboard workspace](dashboards/README.md)
