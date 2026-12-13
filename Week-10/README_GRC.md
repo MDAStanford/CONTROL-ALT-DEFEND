@@ -8,6 +8,8 @@
 
 This interactive Tableau dashboard translates the Week 10 GRC assessment into executive-level reporting on patient records involved, breach determinations, contractual notification deadlines and remediation priorities.
 
+[![Northwind Health — Week 10 Executive Dashboard](dashboards/Dashboard%201.png)](https://public.tableau.com/views/NorthwindHealthWeek10PrivacyRiskBreachResponse/Dashboard1)
+
 **[View Interactive Tableau Dashboard](https://public.tableau.com/views/NorthwindHealthWeek10PrivacyRiskBreachResponse/Dashboard1)**
 
 - 4 privacy incidents; 3,479 incident-associated patient records; 2 breach notifications recommended, subject to Legal.
