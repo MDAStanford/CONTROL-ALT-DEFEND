@@ -1,9 +1,13 @@
-# Week 10 — Dashboard Workspace
+# Week 10 — Executive Dashboard
 
-Planned Tableau executive dashboard for the GRC privacy incident assessment.
+**Status:** Published on Tableau Public.
 
-[Source dataset](../data/GRC_Incident_Register.csv)
+[View interactive dashboard](https://public.tableau.com/views/NorthwindHealthWeek10PrivacyRiskBreachResponse/Dashboard1)
 
-Patient counts represent incident-level records involved, not confirmed breaches or necessarily unique patients. Blank fields represent unavailable or pending information. Unknown-IP report access does not establish malicious acquisition. Final verdicts and deadlines will be added after assessment.
+[Source incident register](../data/GRC_Incident_Register.csv) · [GRC assessment and final verdicts](../README_GRC.md)
 
-Status: Dashboard not yet created.
+The dashboard presents incident-associated patient records, breach determinations, contractual notification deadlines and executive recommendations. The original incident register contains preliminary data; final verdicts and deadlines are documented in the GRC assessment.
+
+Patient counts represent incident-level records involved, not confirmed breaches or necessarily unique patients. Unknown-IP report access does not establish malicious acquisition. Incident D's 36.1% represents 412 of 1,140 patients covered by reports with recorded external access, not confirmed individual record viewing.
+
+Simulated case study; no real patient information.
