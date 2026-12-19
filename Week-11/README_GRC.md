@@ -32,7 +32,7 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
 | R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
-| R04 | TBD | TBD | — | — | — | TBD | TBD | — |
+| R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Compliance/Privacy Officer | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 | R05 | TBD | TBD | — | — | — | TBD | TBD | — |
 
 ### F01 — Assessment rationale
@@ -59,6 +59,16 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 - Compliance/Privacy Officer owns the risk; Operations enforces approved practices; IT implements controls. DentaCloud is not presumed responsible for employee use of personal messaging.
 - Cost: $4,000 first-year allowance: six assumed authorized users × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
 - Review prior communications for potential unauthorized disclosures, preserve relevant evidence and use an approved interim patient communication workflow.
+
+### F04 + F05 — Assessment rationale
+
+- Both findings are consolidated as a single backup protection and recovery risk while retaining traceability.
+- Likelihood 3 (Possible): controls are deficient or unverified; loss, theft and recovery failure are not established.
+- Impact 4 (Major): significant clinic disruption, potential data loss or PHI disclosure; catastrophic or permanent loss is not assumed.
+- Score 12/25 (High under the proposed scale).
+- Compliance/Privacy Officer owns the combined PHI protection and recoverability risk; Operations defines acceptable downtime and data loss; IT executes safeguards and recovery testing; DentaCloud provides recovery evidence.
+- Immediately physically secure the USB backup; maintain recoverability until a validated replacement exists. Verify encryption, access restrictions, protected off-site copies and recovery objectives; document restore results periodically.
+- Cost: $6,000 first-year estimate: $1,000 local hardware, $500 cloud storage, $500 backup software, $2,000 configuration/initial restore tests, $1,500 recovery procedures/periodic testing, $500 contingency. Cloud and software allowances recur; ongoing testing labor also needs funding. Sizing, retention, compatibility, BAA and final costs remain subject to validation. Cloud benchmark: [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance); other line items are preliminary planning allowances.
 
 ## D2 — Executive Board Summary
 
