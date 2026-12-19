@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — findings recorded; risk assessment in progress
+**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary and vendor questions pending
 
 ## Scenario
 
@@ -25,7 +25,7 @@ As Brightline Dental's first GRC analyst, evaluate the findings from the first t
 
 ## D1 — Top Five Risk Register
 
-Assessment in progress; entries are provisional until top-five prioritization. Risk score = likelihood × impact, each rated 1–5.
+Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addressed as a separate governance action. Risk score = likelihood × impact, each rated 1–5.
 
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
@@ -79,7 +79,16 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 - Immediately review and restrict unnecessary privileges through controlled changes that preserve service continuity; maintain independent emergency administrative access.
 - Cost: $5,500 one-time planning allowance: $1,000 access assessment, $1,500 admin/MFA/logging configuration, $1,000 access approvals/emergency access/testing, $1,500 contract/legal review, $500 contingency. Assumes 28 IT hours at $125/hour and existing tooling; incremental PAM licensing and ongoing administration remain unverified. IT and legal benchmarks are cited above.
 
-**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 remains to be assessed; prioritization is pending.
+**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 is addressed separately below; final funding selection is pending.
+
+### F07 — Governance action (outside top five)
+
+The last risk assessment was conducted in 2023. A stale assessment can leave emerging threats, control changes and compliance gaps unidentified. Important but lower immediate urgency than the five identified operational and privacy risks; no evidence of an incident solely from the assessment date.
+
+- Owner: Compliance/Privacy Officer.
+- Treatment: complete a comprehensive, documented risk assessment within 30–60 days; establish a recurring review cadence and reassess following significant changes.
+- Cost: perform internally where feasible; incremental external expense not yet estimated, and internal staff time is not free.
+- This initial two-week assessment is a starting point, not a substitute for a comprehensive assessment.
 
 ## D2 — Executive Board Summary
 
