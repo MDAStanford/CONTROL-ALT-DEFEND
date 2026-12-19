@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — findings recorded; risk assessment pending
+**Status:** Work in progress — findings recorded; risk assessment in progress
 
 ## Scenario
 
@@ -25,15 +25,22 @@ As Brightline Dental's first GRC analyst, evaluate the findings from the first t
 
 ## D1 — Top Five Risk Register
 
-Pending assessment. Risk score = likelihood × impact, each rated 1–5.
+Assessment in progress; entries are provisional until top-five prioritization. Risk score = likelihood × impact, each rated 1–5.
 
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
-| R01 | TBD | TBD | — | — | — | TBD | TBD | — |
+| R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R02 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R03 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R04 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R05 | TBD | TBD | — | — | — | TBD | TBD | — |
+
+### F01 — Assessment rationale
+
+- Likelihood 3 (Possible): inability to locate the BAA is confirmed; absence of an executed agreement and resulting adverse events are not confirmed.
+- Impact 5 (Severe): significant regulatory and financial exposure, with potential patient-care disruption if broader vendor contractual uncertainty compromises continued access to patient records. A missing BAA does not by itself establish service disruption.
+- Score 15/25 (High under the proposed scale).
+- Cost: $2,500 market-based allowance for external legal review, drafting or negotiation, including contingency; not a quote. Actual incremental expense may be lower if an existing agreement is located. Published pricing benchmarks: [General Legal BAA services](https://general.legal/services/hipaa-baas), [commercial legal service pricing](https://reco.legal/pricing).
 
 ## D2 — Executive Board Summary
 
