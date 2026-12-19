@@ -33,7 +33,7 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 | R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
 | R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
 | R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Compliance/Privacy Officer | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
-| R05 | TBD | TBD | — | — | — | TBD | TBD | — |
+| R05 | F06 | Unrestricted contractor administrative access and inadequate contractual safeguards expose Brightline to PHI compromise, unauthorized changes and operational dependency. | 4 | 5 | 20 | Operations Manager | Mitigate: least privilege, separate admin accounts, MFA, time-limited privileges, logging, emergency access and contractual security clauses. | $5,500 |
 
 ### F01 — Assessment rationale
 
@@ -69,6 +69,17 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 - Compliance/Privacy Officer owns the combined PHI protection and recoverability risk; Operations defines acceptable downtime and data loss; IT executes safeguards and recovery testing; DentaCloud provides recovery evidence.
 - Immediately physically secure the USB backup; maintain recoverability until a validated replacement exists. Verify encryption, access restrictions, protected off-site copies and recovery objectives; document restore results periodically.
 - Cost: $6,000 first-year estimate: $1,000 local hardware, $500 cloud storage, $500 backup software, $2,000 configuration/initial restore tests, $1,500 recovery procedures/periodic testing, $500 contingency. Cloud and software allowances recur; ongoing testing labor also needs funding. Sizing, retention, compatibility, BAA and final costs remain subject to validation. Cloud benchmark: [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance); other line items are preliminary planning allowances.
+
+### F06 — Assessment rationale
+
+- Likelihood 4 (Likely): concentrated unrestricted administrative access and absent security clauses increase exposure to human error, credential compromise or misuse; no malicious activity is established.
+- Impact 5 (Severe): privileged access creates an organization-wide potential blast radius, including PHI and clinic operations.
+- Score 20/25 (Critical under the proposed scale).
+- Operations owns business access authorization; business owner approves contract changes; Compliance defines safeguards; IT implements approved controls under independent oversight. Contractor cannot approve their own access.
+- Immediately review and restrict unnecessary privileges through controlled changes that preserve service continuity; maintain independent emergency administrative access.
+- Cost: $5,500 one-time planning allowance: $1,000 access assessment, $1,500 admin/MFA/logging configuration, $1,000 access approvals/emergency access/testing, $1,500 contract/legal review, $500 contingency. Assumes 28 IT hours at $125/hour and existing tooling; incremental PAM licensing and ongoing administration remain unverified. IT and legal benchmarks are cited above.
+
+**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 remains to be assessed; prioritization is pending.
 
 ## D2 — Executive Board Summary
 
