@@ -31,7 +31,7 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 |---|---|---|---:|---:|---:|---|---|---:|
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
-| R03 | TBD | TBD | — | — | — | TBD | TBD | — |
+| R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
 | R04 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R05 | TBD | TBD | — | — | — | TBD | TBD | — |
 
@@ -50,6 +50,15 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 - Operations owns business access decisions; IT implements approved controls and Compliance monitors effectiveness.
 - Cost: estimated 32 hours at $125/hour ($4,000) plus $1,000 contingency for configuration, provisioning, documentation, training and testing. One-time implementation allowance assumes required features are included in the current subscription; incremental recurring licensing remains unverified. Benchmark: [Clutch IT services pricing](https://clutch.co/it-services/msp/pricing). Estimated hours are planning assumptions, not a quote.
 - Vendor validation: availability and incremental licensing costs of individual identities, RBAC and MFA.
+
+### F03 — Assessment rationale
+
+- Likelihood 3 (Possible): personal WhatsApp use is confirmed; unauthorized disclosure or device compromise is not established.
+- Impact 5 (Severe): credible severe PHI exposure scenario affecting sensitive X-rays, patient trust and regulatory exposure; not a confirmed breach.
+- Score 15/25 (High under the proposed scale).
+- Compliance/Privacy Officer owns the risk; Operations enforces approved practices; IT implements controls. DentaCloud is not presumed responsible for employee use of personal messaging.
+- Cost: $4,000 first-year allowance: six assumed authorized users × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
+- Review prior communications for potential unauthorized disclosures, preserve relevant evidence and use an approved interim patient communication workflow.
 
 ## D2 — Executive Board Summary
 
