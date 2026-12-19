@@ -30,7 +30,7 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
-| R02 | TBD | TBD | — | — | — | TBD | TBD | — |
+| R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
 | R03 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R04 | TBD | TBD | — | — | — | TBD | TBD | — |
 | R05 | TBD | TBD | — | — | — | TBD | TBD | — |
@@ -41,6 +41,15 @@ Assessment in progress; entries are provisional until top-five prioritization. R
 - Impact 5 (Severe): significant regulatory and financial exposure, with potential patient-care disruption if broader vendor contractual uncertainty compromises continued access to patient records. A missing BAA does not by itself establish service disruption.
 - Score 15/25 (High under the proposed scale).
 - Cost: $2,500 market-based allowance for external legal review, drafting or negotiation, including contingency; not a quote. Actual incremental expense may be lower if an existing agreement is located. Published pricing benchmarks: [General Legal BAA services](https://general.legal/services/hipaa-baas), [commercial legal service pricing](https://reco.legal/pricing).
+
+### F02 — Assessment rationale
+
+- Likelihood 4 (Likely): shared credentials are an ongoing practice at all three clinics; misuse or unauthorized access is not confirmed.
+- Impact 4 (Major): loss of accountability, potentially unauthorized PHI access and impaired investigation or offboarding.
+- Score 16/25 (Critical under the proposed scale).
+- Operations owns business access decisions; IT implements approved controls and Compliance monitors effectiveness.
+- Cost: estimated 32 hours at $125/hour ($4,000) plus $1,000 contingency for configuration, provisioning, documentation, training and testing. One-time implementation allowance assumes required features are included in the current subscription; incremental recurring licensing remains unverified. Benchmark: [Clutch IT services pricing](https://clutch.co/it-services/msp/pricing). Estimated hours are planning assumptions, not a quote.
+- Vendor validation: availability and incremental licensing costs of individual identities, RBAC and MFA.
 
 ## D2 — Executive Board Summary
 
