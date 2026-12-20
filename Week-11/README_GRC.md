@@ -32,7 +32,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
 | R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 4 | 5 | 20 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
-| R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Compliance/Privacy Officer | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
+| R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Operations Manager | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 | R05 | F06 | Unrestricted contractor administrative access and inadequate contractual safeguards expose Brightline to PHI compromise, unauthorized changes and operational dependency. | 4 | 5 | 20 | Operations Manager | Mitigate: least privilege, separate admin accounts, MFA, time-limited privileges, logging, emergency access and contractual security clauses. | $5,500 |
 
 ### F01 — Assessment rationale
@@ -57,7 +57,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 - Impact 5 (Severe): credible severe PHI exposure scenario affecting sensitive X-rays, patient trust and regulatory exposure; not a confirmed breach.
 - Score 20/25 (Critical under the proposed scale).
 - Compliance/Privacy Officer owns the risk; Operations enforces approved practices; IT implements controls. DentaCloud is not presumed responsible for employee use of personal messaging.
-- Cost: $4,000 first-year allowance: six assumed authorized users × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
+- Cost: $4,000 first-year allowance: six assumed authorized users (two front-desk/reception staff per clinic responsible for patient communications) × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
 - Review prior communications for potential unauthorized disclosures, preserve relevant evidence and use an approved interim patient communication workflow.
 
 ### F04 + F05 — Assessment rationale
@@ -66,7 +66,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 - Likelihood 3 (Possible): controls are deficient or unverified; loss, theft and recovery failure are not established.
 - Impact 4 (Major): significant clinic disruption, potential data loss or PHI disclosure; catastrophic or permanent loss is not assumed.
 - Score 12/25 (High under the proposed scale).
-- Compliance/Privacy Officer owns the combined PHI protection and recoverability risk; Operations defines acceptable downtime and data loss; IT executes safeguards and recovery testing; DentaCloud provides recovery evidence.
+- Operations Manager owns the combined backup protection and recovery risk and defines acceptable downtime and data loss; IT executes backup safeguards and recovery testing; Compliance/Privacy Officer verifies PHI protection requirements; DentaCloud provides cloud recovery evidence.
 - Immediately physically secure the USB backup; maintain recoverability until a validated replacement exists. Verify encryption, access restrictions, protected off-site copies and recovery objectives; document restore results periodically.
 - Cost: $6,000 first-year estimate: $1,000 local hardware, $500 cloud storage, $500 backup software, $2,000 configuration/initial restore tests, $1,500 recovery procedures/periodic testing, $500 contingency. Cloud and software allowances recur; ongoing testing labor also needs funding. Sizing, retention, compatibility, BAA and final costs remain subject to validation. Cloud benchmark: [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance); other line items are preliminary planning allowances.
 
@@ -96,6 +96,8 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 **Funding recommendation:** Approve one coordinated security and compliance remediation program, with privileged access modernization and secure patient communications as immediate priorities, followed by the remaining coordinated workstreams. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
 
+If the board can fund only one capability, prioritize **Identity & Privileged Access Modernization ($10,500)**: it addresses two critical risks (R02 and R05) and establishes individual accountability, least privilege and MFA as foundations for safe access to PHI. This does not defer immediate containment of unsafe patient messaging or other mandatory compliance corrections.
+
 | Program workstream | Estimated first-year cost |
 |---|---:|
 | Identity and privileged access modernization | $10,500 |
@@ -107,7 +109,7 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 **Why fund it:** Protect patient information and continuity of care across all three clinics while addressing regulatory assurance and reducing dependency on a single privileged contractor. Coordinating these workstreams under one program enables accountable ownership, sequenced changes, and evidence-based verification instead of disconnected purchases.
 
-**Execution and assurance:** Immediately initiate low-cost containment and compliance corrections; do not defer them until next year's funding. Prioritize review and restriction of excessive privileges, individual staff accounts and discontinuation of personal messaging for PHI. Verify the BAA and restore capability, secure the exposed backup media, and complete an updated risk assessment within 30–60 days. Operations owns business access decisions; Compliance oversees PHI safeguards; IT carries out approved changes. Report progress through evidence of individual account coverage, privileged access review, approved messaging adoption, executed BAA verification, and successful restore testing.
+**Execution and assurance:** Immediately initiate low-cost containment and compliance corrections; do not defer them until next year's funding. Prioritize review and restriction of excessive privileges, individual staff accounts and discontinuation of personal messaging for PHI. Verify the BAA and restore capability, secure the exposed backup media, and complete an updated risk assessment within 30–60 days. Operations owns business access decisions and business continuity risk; Compliance oversees PHI safeguards; IT carries out approved changes and recovery testing. Report progress through evidence of individual account coverage, privileged access review, approved messaging adoption, executed BAA verification, and successful restore testing.
 
 **Budget and residual exposure:** $23,000 is a first-year planning estimate, not a vendor quote or guaranteed compliance outcome. Incremental licensing, recurring expenses, internal assessment time, and vendor capability must be validated before commitments. The $2,000 unallocated amount provides limited headroom; escalate material changes to management. Funding alone will not establish compliance or eliminate all risk; verify control effectiveness and reassess residual risk after implementation.
 
@@ -146,6 +148,6 @@ Planned: reusable risk register as the data source for three decision-focused re
 
 ## Submission
 
-The official assessment will be limited to two pages. Google Sheets reports and source data will be supplemental portfolio materials.
+The official assessment will be limited to two pages: a concise top-five risk register and five vendor questions on one page, with a one-page board summary on the other. Verify in the rendered PDF that the direct answer to “Are we OK?” appears within the first three lines of the board summary, and that the document has exactly two pages with no clipping or overflow. Keep detailed rationales, residual risk analysis, pricing benchmarks and Google Sheets reports/source data as supplemental portfolio materials.
 
 *Fictional training case for Control + Alt + Defend; not a production assessment.*
