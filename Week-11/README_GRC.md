@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted; vendor questions pending
+**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary and vendor questionnaire drafted; final two-page submission and Google Sheets reporting pending
 
 ## Scenario
 
@@ -25,7 +25,7 @@ As Brightline Dental's first GRC analyst, evaluate the findings from the first t
 
 ## D1 — Top Five Risk Register
 
-Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addressed as a separate governance action. Risk score = likelihood × impact, each rated 1–5.
+Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addressed as a separate governance action. Risk score = likelihood × impact, each rated 1–5. Qualitative planning estimates for the coming year, subject to validation. Proposed severity bands: Low 1–4; Medium 5–9; High 10–15; Critical 16–25. Scores represent adverse-event exposure under current controls, not the probability that a confirmed finding exists.
 
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
@@ -79,7 +79,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 - Immediately review and restrict unnecessary privileges through controlled changes that preserve service continuity; maintain independent emergency administrative access.
 - Cost: $5,500 one-time planning allowance: $1,000 access assessment, $1,500 admin/MFA/logging configuration, $1,000 access approvals/emergency access/testing, $1,500 contract/legal review, $500 contingency. Assumes 28 IT hours at $125/hour and existing tooling; incremental PAM licensing and ongoing administration remain unverified. IT and legal benchmarks are cited above.
 
-**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 is addressed separately below; the coordinated remediation program is the selected funding recommendation.
+**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or a binding quote. F07 is addressed separately below; the coordinated remediation program is the selected funding recommendation.
 
 ### F07 — Governance action (outside top five)
 
@@ -113,14 +113,20 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 ## D3 — DentaCloud Vendor Questionnaire
 
-Five evidence-oriented questions pending risk assessment.
+Request the following from DentaCloud's account manager. Written responses, evidence and pricing are requested; no answers or vendor capabilities are assumed.
 
-## Supplemental Portfolio Material — Tableau
+1. **BAA and data portability:** Can you provide the executed BAA covering Brightline, together with the applicable terms for PHI return, export and deletion upon service termination?
+2. **Workforce identity:** Can you provide documentation and an itemized quote for individual accounts, role-based access, MFA and user provisioning/deprovisioning for up to 45 staff across three clinics?
+3. **Patient communication:** What approved secure patient messaging and diagnostic-image sharing features are available, including access controls, retention and associated fees? Please provide documentation.
+4. **Backup and recovery:** Can you provide the backup policy, retention and recovery commitments (RPO/RTO), recent restore-test evidence, and the process for Brightline to validate recovery of its own records?
+5. **Privileged access and auditability:** What controls support separate, least-privileged and time-limited administrator access, MFA, and customer-accessible audit logs (including retention and export)? Please provide control documentation, sample redacted audit evidence and any incremental costs.
 
-Planned: executive risk dashboard built from the approved risk register, including a likelihood-impact heat map, ranked risks, risk details and funding context. No illustrative scores will be treated as assessment results.
+## Supplemental Portfolio Material — Google Sheets
+
+Planned: reusable risk register as the data source for three decision-focused reports (risk exposure, financial analysis and expected risk reduction), each with a concise executive interpretation and action. The first two reports use agreed current scores and cost estimates. Residual risk targets remain unassessed and will not be invented or represented as validated results.
 
 ## Submission
 
-The official assessment will be limited to two pages. Tableau and source data will be supplemental portfolio materials.
+The official assessment will be limited to two pages. Google Sheets reports and source data will be supplemental portfolio materials.
 
 *Fictional training case for Control + Alt + Defend; not a production assessment.*
