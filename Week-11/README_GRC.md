@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary and vendor questions pending
+**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted; vendor questions pending
 
 ## Scenario
 
@@ -79,7 +79,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 - Immediately review and restrict unnecessary privileges through controlled changes that preserve service continuity; maintain independent emergency administrative access.
 - Cost: $5,500 one-time planning allowance: $1,000 access assessment, $1,500 admin/MFA/logging configuration, $1,000 access approvals/emergency access/testing, $1,500 contract/legal review, $500 contingency. Assumes 28 IT hours at $125/hour and existing tooling; incremental PAM licensing and ongoing administration remain unverified. IT and legal benchmarks are cited above.
 
-**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 is addressed separately below; final funding selection is pending.
+**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or the final single-initiative funding recommendation. F07 is addressed separately below; the coordinated remediation program is the selected funding recommendation.
 
 ### F07 — Governance action (outside top five)
 
@@ -92,7 +92,24 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 ## D2 — Executive Board Summary
 
-Pending risk assessment and funding decision. Answer "Are we OK?" in the first three lines; recommend one initiative within the $25,000 ceiling and explain why it takes priority.
+**We are not OK today, but we can get there.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
+
+**Funding recommendation:** Approve one coordinated security and compliance remediation program, with identity and privileged access modernization as the first priority. Two of the five assessed risks are critical: unrestricted contractor access (20/25) and shared credentials (16/25). Three are high: vendor contractual assurance (15/25), personal patient messaging (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
+
+| Program workstream | Estimated first-year cost |
+|---|---:|
+| Identity and privileged access modernization | $10,500 |
+| Secure patient communications | $4,000 |
+| Backup protection and validated recovery | $6,000 |
+| Vendor contractual assurance | $2,500 |
+| **Total** | **$23,000** |
+| **Unallocated budget** | **$2,000** |
+
+**Why fund it:** Protect patient information and continuity of care across all three clinics while addressing regulatory assurance and reducing dependency on a single privileged contractor. Coordinating these workstreams under one program enables accountable ownership, sequenced changes, and evidence-based verification instead of disconnected purchases.
+
+**Execution and assurance:** Immediately initiate low-cost containment and compliance corrections; do not defer them until next year's funding. Prioritize review and restriction of excessive privileges, individual staff accounts and discontinuation of personal messaging for PHI. Verify the BAA and restore capability, secure the exposed backup media, and complete an updated risk assessment within 30–60 days. Operations owns business access decisions; Compliance oversees PHI safeguards; IT carries out approved changes. Report progress through evidence of individual account coverage, privileged access review, approved messaging adoption, executed BAA verification, and successful restore testing.
+
+**Budget and residual exposure:** $23,000 is a first-year planning estimate, not a vendor quote or guaranteed compliance outcome. Incremental licensing, recurring expenses, internal assessment time, and vendor capability must be validated before commitments. The $2,000 unallocated amount provides limited headroom; escalate material changes to management. Funding alone will not establish compliance or eliminate all risk; verify control effectiveness and reassess residual risk after implementation.
 
 ## D3 — DentaCloud Vendor Questionnaire
 
