@@ -5,11 +5,19 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted and vendor questionnaire approved; final two-page submission and Google Sheets reporting pending
+**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted and vendor questionnaire approved; risk exposure visualization completed; final two-page submission and additional Google Sheets reports pending
 
 ## Scenario
 
 As Brightline Dental's first GRC analyst, evaluate the findings from the first two weeks and brief the owner and board in January. Answer two questions: "Are we OK?" and "What is the one initiative we should fund next year?"
+
+## Executive Risk Overview — Current Risk Exposure
+
+![Brightline Dental current risk exposure: three critical risks (R02, R03 and R05) and two high risks (R01 and R04)](assets/risk-heat-map.png)
+
+**Business interpretation:** Three of the five prioritized risks are critical and two are high. The concentration of exposure in unrestricted contractor access, personal patient messaging and shared credentials calls for immediate corrective action to protect patient information and continuity of care.
+
+*Supplemental Google Sheets visualization; assessment snapshot as of December 19, 2026. Scores represent qualitative exposure, not confirmed incidents.*
 
 ## Initial findings
 
@@ -144,7 +152,7 @@ Current: 3 critical and 2 high. Projected: 0 critical, 2 high and 3 medium. Targ
 
 ## Supplemental Portfolio Material — Google Sheets
 
-Planned: reusable risk register as the data source for three decision-focused reports (risk exposure, financial analysis and expected risk reduction), each with a concise executive interpretation and action. The first two reports use agreed current scores and cost estimates. Projected residual risk targets have been approved for planning; control implementation and validation are still pending.
+The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. Financial analysis and projected risk reduction reports remain planned. Residual risk targets are approved for planning; control implementation and validation remain pending.
 
 ## Submission
 
