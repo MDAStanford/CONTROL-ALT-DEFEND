@@ -28,7 +28,7 @@
 | F06 | A part-time IT contractor has administrative access to everything and no contractual security clauses. | Privileged access / Third-party risk |
 | F07 | The last risk assessment was conducted in 2023. | Governance / Risk management |
 
-## D1 — Top Five Risk Register
+## Deliverable 1 — Top Five Risk Register
 
 Risk score = likelihood × impact (1–5 each). Low: 1–4; Medium: 5–9; High: 10–15; Critical: 16–25.
 
@@ -54,7 +54,7 @@ Estimates are first-year planning allowances, not quotes. Confirm licensing, rec
 
 **F07:** Compliance should update the 2023 risk assessment within 30–60 days; incremental costs remain unestimated.
 
-## D2 — Executive Board Summary
+## Deliverable 2 — Executive Board Summary
 
 **WE ARE NOT OK TODAY, BUT WE ARE WELL POSITIONED TO GET THERE.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
 
@@ -84,7 +84,7 @@ Projection: R02 16 → 8; R05 20 → 10; R03 remains critical until separately t
 
 **Budget and residual exposure:** $23,000 is a first-year planning estimate, not a vendor quote or guaranteed compliance outcome. Incremental licensing, recurring expenses, internal assessment time, and vendor capability must be validated before commitments. The $2,000 unallocated amount provides limited headroom; escalate material changes to management. Funding alone will not establish compliance or eliminate all risk; verify control effectiveness and reassess residual risk after implementation.
 
-## D3 — DentaCloud Vendor Questionnaire
+## Deliverable 3 — DentaCloud Vendor Questionnaire
 
 Request written responses, supporting evidence and pricing where applicable.
 
