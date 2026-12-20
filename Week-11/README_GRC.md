@@ -15,6 +15,8 @@ As Brightline Dental's first GRC analyst, evaluate the findings from the first t
 
 ![Brightline Dental current risk exposure: three critical risks (R02, R03 and R05) and two high risks (R01 and R04)](assets/risk-heat-map.png)
 
+[Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) (subject to access permissions).
+
 **Business interpretation:** Three of the five prioritized risks are critical and two are high. The concentration of exposure in unrestricted contractor access, personal patient messaging and shared credentials calls for immediate corrective action to protect patient information and continuity of care.
 
 *Supplemental Google Sheets visualization; assessment snapshot as of December 19, 2026. Scores represent qualitative exposure, not confirmed incidents.*
@@ -111,6 +113,8 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 > For 42% of the available budget, successful implementation is projected to reduce the number of critical risks from three to one (67% reduction by count). Other immediate containment and required compliance corrections must proceed.
 
+Projection: R02 16 → 8; R05 20 → 10; R03 remains critical until separately treated.
+
 | Program workstream | Estimated first-year cost |
 |---|---:|
 | Identity and privileged access modernization | $10,500 |
@@ -140,10 +144,6 @@ Five questions approved by the analyst. Request written responses, supporting ev
    - **Purpose:** Verify recoverability and operational resilience to protect continuity of care. Clinic-level power arrangements and the local USB backup remain Brightline's responsibility; no clinic power deficiency is assumed.
 5. **Privileged access and audit logging (F06):** What controls does DentaCloud support for separate administrative accounts, least privilege, time-limited privileged access, MFA and audit logging? Please provide supporting documentation, sample redacted audit logs and associated licensing costs.
    - **Purpose:** Validate the technical feasibility and cost of restricting contractor privileges while maintaining operational continuity and individual accountability.
-
-## Supplemental Portfolio Material — Google Sheets
-
-The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. The heat map is the sole supplemental visualization; no additional reports are required. Projected IAM benefit is conditional on successful implementation and validation. R02 is targeted to move from 16 to 8 and R05 from 20 to 10; R03 remains critical until separately treated.
 
 ## Submission
 
