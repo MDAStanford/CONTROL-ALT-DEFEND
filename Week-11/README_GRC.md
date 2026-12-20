@@ -46,11 +46,11 @@ Estimates are first-year planning allowances, not quotes. Confirm licensing, rec
 
 | Risk | Scoring rationale | Cost basis |
 |---|---|---|
-| R03 | Ongoing personal messaging exposes sensitive PHI; no breach confirmed. | Six reception users (two per clinic) × $24/month × 12 = $1,728; $1,000 setup, $1,000 training/policy, $272 contingency. [Pricing](https://sprucehealth.com/plans). |
-| R05 | Unrestricted administrative access presents organization-wide exposure; no misuse confirmed. | $1,000 assessment, $1,500 configuration, $1,000 approval/testing, $1,500 legal review, $500 contingency. Assumes existing tools; additional privileged-access licensing unverified. |
-| R02 | Shared accounts are an ongoing practice and undermine accountability; no unauthorized access confirmed. | 32 hours × $125/hour + $1,000 contingency. Assumes existing features; confirm additional licensing. [IT pricing benchmark](https://clutch.co/it-services/msp/pricing). |
-| R01 | BAA cannot be located; its absence is not confirmed. Potential regulatory and contractual exposure is severe. | $2,500 legal review/negotiation allowance. [BAA pricing](https://general.legal/services/hipaa-baas), [legal services benchmark](https://reco.legal/pricing). |
-| R04 | Backup safeguards and recovery are unverified; data loss or disruption is not confirmed. | $1,000 hardware, $500 storage, $500 software, $2,000 configuration/testing, $1,500 recovery procedures/testing, $500 contingency. [Cloud pricing](https://www.backblaze.com/cloud-storage/pricing), [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance). |
+| R03 | Ongoing personal messaging exposes sensitive PHI; no breach confirmed. | $1,728 licensing (6 users), $2,000 setup/training, $272 contingency. [Pricing](https://sprucehealth.com/plans). |
+| R05 | Unrestricted administrative access presents organization-wide exposure; no misuse confirmed. | $3,500 implementation, $1,500 legal review, $500 contingency; assumes existing tools. |
+| R02 | Shared accounts are an ongoing practice and undermine accountability; no unauthorized access confirmed. | $4,000 implementation (32 hours × $125), $1,000 contingency; assumes existing features. [IT pricing benchmark](https://clutch.co/it-services/msp/pricing). |
+| R01 | BAA cannot be located; its absence is not confirmed. Potential regulatory and contractual exposure is severe. | $2,500 legal review and negotiation. [BAA pricing](https://general.legal/services/hipaa-baas), [legal services benchmark](https://reco.legal/pricing). |
+| R04 | Backup safeguards and recovery are unverified; data loss or disruption is not confirmed. | $2,000 hardware/storage/software, $3,500 implementation/testing, $500 contingency. [Cloud pricing](https://www.backblaze.com/cloud-storage/pricing), [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance). |
 
 **F07:** Compliance should update the 2023 risk assessment within 30–60 days; incremental costs remain unestimated.
 
