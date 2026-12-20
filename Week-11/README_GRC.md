@@ -141,26 +141,12 @@ Five questions approved by the analyst. Request written responses, supporting ev
 5. **Privileged access and audit logging (F06):** What controls does DentaCloud support for separate administrative accounts, least privilege, time-limited privileged access, MFA and audit logging? Please provide supporting documentation, sample redacted audit logs and associated licensing costs.
    - **Purpose:** Validate the technical feasibility and cost of restricting contractor privileges while maintaining operational continuity and individual accountability.
 
-## Supplemental Analysis — Projected Residual Risk
-
-Analyst-approved qualitative targets conditional on successful implementation and effectiveness testing. Impact remains unchanged; projected likelihood reflects expected prevention and assurance improvements, not measured incident probabilities.
-
-| Risk | Current L | Current I | Current score | Target L | Target I | Target score | Target severity |
-|---|---:|---:|---:|---:|---:|---:|---|
-| R05 / F06 — Contractor privileges | 4 | 5 | 20 | 2 | 5 | 10 | High |
-| R03 / F03 — Personal WhatsApp | 4 | 5 | 20 | 2 | 5 | 10 | High |
-| R02 / F02 — Shared credentials | 4 | 4 | 16 | 2 | 4 | 8 | Medium |
-| R01 / F01 — Missing BAA | 3 | 5 | 15 | 1 | 5 | 5 | Medium |
-| R04 / F04 + F05 — Backup and recovery | 3 | 4 | 12 | 2 | 4 | 8 | Medium |
-
-Current: 3 critical and 2 high. Projected: 0 critical, 2 high and 3 medium. Targets are conditional; management must reassess and determine acceptance of remaining exposure after validating controls. The ordinal scores are not financial-loss estimates or measured probabilities.
-
 ## Supplemental Portfolio Material — Google Sheets
 
-The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. The heat map is the sole supplemental visualization; no additional reports are required. Residual risk targets are approved for planning; control implementation and validation remain pending.
+The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. The heat map is the sole supplemental visualization; no additional reports are required. Projected IAM benefit is conditional on successful implementation and validation. R02 is targeted to move from 16 to 8 and R05 from 20 to 10; R03 remains critical until separately treated.
 
 ## Submission
 
-The official two-page assessment is prepared separately for blind marking: a concise top-five risk register and five vendor questions on page one, with the board summary on page two. The rendered PDF has been checked for page count, readability and the direct answer to “Are we OK?” within the first three lines of the board summary. Detailed rationales, residual risk analysis, pricing benchmarks and the Google Sheets risk register and heat map are supplemental portfolio materials.
+The official two-page assessment is prepared separately for blind marking: a concise top-five risk register and five vendor questions on page one, with the board summary on page two. The rendered PDF has been checked for page count, readability and the direct answer to “Are we OK?” within the first three lines of the board summary. Detailed rationales, pricing benchmarks and the Google Sheets risk register and heat map are supplemental portfolio materials.
 
 *Fictional training case for Control + Alt + Defend; not a production assessment.*
