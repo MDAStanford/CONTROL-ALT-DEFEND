@@ -145,8 +145,4 @@ Five questions approved by the analyst. Request written responses, supporting ev
 5. **Privileged access and audit logging (F06):** What controls does DentaCloud support for separate administrative accounts, least privilege, time-limited privileged access, MFA and audit logging? Please provide supporting documentation, sample redacted audit logs and associated licensing costs.
    - **Purpose:** Validate the technical feasibility and cost of restricting contractor privileges while maintaining operational continuity and individual accountability.
 
-## Submission
-
-The official two-page assessment is prepared separately for blind marking: a concise top-five risk register and five vendor questions on page one, with the board summary on page two. The rendered PDF has been checked for page count, readability and the direct answer to “Are we OK?” within the first three lines of the board summary. Detailed rationales, pricing benchmarks and the Google Sheets risk register and heat map are supplemental portfolio materials.
-
 *Fictional training case for Control + Alt + Defend; not a production assessment.*
