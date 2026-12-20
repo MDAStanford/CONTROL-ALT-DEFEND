@@ -56,7 +56,7 @@ Estimates are first-year planning allowances, not quotes. Confirm licensing, rec
 
 ## D2 — Executive Board Summary
 
-**We are not OK today, but we can get there.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
+**WE ARE NOT OK TODAY, BUT WE ARE WELL POSITIONED TO GET THERE.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
 
 **Funding recommendation:** Approve one coordinated security and compliance remediation program, with privileged access modernization and secure patient communications as immediate priorities, followed by the remaining coordinated workstreams. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
 
