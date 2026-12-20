@@ -94,7 +94,7 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 **We are not OK today, but we can get there.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
 
-**Funding recommendation:** Approve one coordinated security and compliance remediation program, with identity and privileged access modernization as the first priority. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
+**Funding recommendation:** Approve one coordinated security and compliance remediation program, with privileged access modernization and secure patient communications as immediate priorities, followed by the remaining coordinated workstreams. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
 
 | Program workstream | Estimated first-year cost |
 |---|---:|
@@ -126,9 +126,23 @@ Five questions approved by the analyst. Request written responses, supporting ev
 5. **Privileged access and audit logging (F06):** What controls does DentaCloud support for separate administrative accounts, least privilege, time-limited privileged access, MFA and audit logging? Please provide supporting documentation, sample redacted audit logs and associated licensing costs.
    - **Purpose:** Validate the technical feasibility and cost of restricting contractor privileges while maintaining operational continuity and individual accountability.
 
+## Supplemental Analysis — Projected Residual Risk
+
+Analyst-approved qualitative targets conditional on successful implementation and effectiveness testing. Impact remains unchanged; projected likelihood reflects expected prevention and assurance improvements, not measured incident probabilities.
+
+| Risk | Current L | Current I | Current score | Target L | Target I | Target score | Target severity |
+|---|---:|---:|---:|---:|---:|---:|---|
+| R05 / F06 — Contractor privileges | 4 | 5 | 20 | 2 | 5 | 10 | High |
+| R03 / F03 — Personal WhatsApp | 4 | 5 | 20 | 2 | 5 | 10 | High |
+| R02 / F02 — Shared credentials | 4 | 4 | 16 | 2 | 4 | 8 | Medium |
+| R01 / F01 — Missing BAA | 3 | 5 | 15 | 1 | 5 | 5 | Medium |
+| R04 / F04 + F05 — Backup and recovery | 3 | 4 | 12 | 2 | 4 | 8 | Medium |
+
+Current: 3 critical and 2 high. Projected: 0 critical, 2 high and 3 medium. Targets are conditional; management must reassess and determine acceptance of remaining exposure after validating controls. The ordinal scores are not financial-loss estimates or measured probabilities.
+
 ## Supplemental Portfolio Material — Google Sheets
 
-Planned: reusable risk register as the data source for three decision-focused reports (risk exposure, financial analysis and expected risk reduction), each with a concise executive interpretation and action. The first two reports use agreed current scores and cost estimates. Residual risk targets remain unassessed and will not be invented or represented as validated results.
+Planned: reusable risk register as the data source for three decision-focused reports (risk exposure, financial analysis and expected risk reduction), each with a concise executive interpretation and action. The first two reports use agreed current scores and cost estimates. Projected residual risk targets have been approved for planning; control implementation and validation are still pending.
 
 ## Submission
 
