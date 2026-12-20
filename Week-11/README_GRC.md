@@ -31,7 +31,7 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 |---|---|---|---:|---:|---:|---|---|---:|
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
-| R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
+| R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 4 | 5 | 20 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
 | R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Compliance/Privacy Officer | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 | R05 | F06 | Unrestricted contractor administrative access and inadequate contractual safeguards expose Brightline to PHI compromise, unauthorized changes and operational dependency. | 4 | 5 | 20 | Operations Manager | Mitigate: least privilege, separate admin accounts, MFA, time-limited privileges, logging, emergency access and contractual security clauses. | $5,500 |
 
@@ -53,9 +53,9 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 
 ### F03 — Assessment rationale
 
-- Likelihood 3 (Possible): personal WhatsApp use is confirmed; unauthorized disclosure or device compromise is not established.
+- Likelihood 4 (Likely): recurring patient communications through personal accounts across an unmanaged channel create persistent exposure to misdirection, uncontrolled retention or device compromise; an unauthorized disclosure has not been established. Rating increased during final consistency review.
 - Impact 5 (Severe): credible severe PHI exposure scenario affecting sensitive X-rays, patient trust and regulatory exposure; not a confirmed breach.
-- Score 15/25 (High under the proposed scale).
+- Score 20/25 (Critical under the proposed scale).
 - Compliance/Privacy Officer owns the risk; Operations enforces approved practices; IT implements controls. DentaCloud is not presumed responsible for employee use of personal messaging.
 - Cost: $4,000 first-year allowance: six assumed authorized users × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
 - Review prior communications for potential unauthorized disclosures, preserve relevant evidence and use an approved interim patient communication workflow.
@@ -94,7 +94,7 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 **We are not OK today, but we can get there.** Our current security and compliance deficiencies expose Brightline to patient privacy violations, operational disruption and regulatory consequences. With a targeted $23,000 remediation program, we can materially reduce these risks and strengthen our ability to deliver uninterrupted patient care.
 
-**Funding recommendation:** Approve one coordinated security and compliance remediation program, with identity and privileged access modernization as the first priority. Two of the five assessed risks are critical: unrestricted contractor access (20/25) and shared credentials (16/25). Three are high: vendor contractual assurance (15/25), personal patient messaging (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
+**Funding recommendation:** Approve one coordinated security and compliance remediation program, with identity and privileged access modernization as the first priority. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
 
 | Program workstream | Estimated first-year cost |
 |---|---:|
