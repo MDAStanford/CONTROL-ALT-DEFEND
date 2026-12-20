@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary and vendor questionnaire drafted; final two-page submission and Google Sheets reporting pending
+**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted and vendor questionnaire approved; final two-page submission and Google Sheets reporting pending
 
 ## Scenario
 
@@ -113,13 +113,18 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 ## D3 — DentaCloud Vendor Questionnaire
 
-Request the following from DentaCloud's account manager. Written responses, evidence and pricing are requested; no answers or vendor capabilities are assumed.
+Five questions approved by the analyst. Request written responses, supporting evidence and pricing where applicable; no vendor capabilities or responses are assumed.
 
-1. **BAA and data portability:** Can you provide the executed BAA covering Brightline, together with the applicable terms for PHI return, export and deletion upon service termination?
-2. **Workforce identity:** Can you provide documentation and an itemized quote for individual accounts, role-based access, MFA and user provisioning/deprovisioning for up to 45 staff across three clinics?
-3. **Patient communication:** What approved secure patient messaging and diagnostic-image sharing features are available, including access controls, retention and associated fees? Please provide documentation.
-4. **Backup and recovery:** Can you provide the backup policy, retention and recovery commitments (RPO/RTO), recent restore-test evidence, and the process for Brightline to validate recovery of its own records?
-5. **Privileged access and auditability:** What controls support separate, least-privileged and time-limited administrator access, MFA, and customer-accessible audit logs (including retention and export)? Please provide control documentation, sample redacted audit evidence and any incremental costs.
+1. **BAA and contractual assurance (F01):** Can you provide our executed Business Associate Agreement, together with the contractual terms governing patient data export, return and deletion upon service termination?
+   - **Purpose:** Validate HIPAA contractual assurance and address vendor dependency and business continuity.
+2. **Identity and access management (F02):** Can you provide documentation and an itemized quote for individual user accounts, role-based access control, MFA and user provisioning/deprovisioning for up to 45 staff across three clinics?
+   - **Purpose:** Validate proposed IAM controls and the $5,000 implementation estimate against additional licensing requirements.
+3. **Secure patient communications (F03):** What secure patient messaging and diagnostic-image sharing capabilities are available within DentaCloud, including access controls, retention policies and associated licensing costs? Please provide supporting documentation.
+   - **Purpose:** Determine whether Brightline can eliminate personal WhatsApp use through existing DentaCloud functionality, potentially reducing the $4,000 remediation estimate.
+4. **Backup and disaster recovery (F04; cloud component of F04 + F05):** Can you provide your backup policy, data retention periods, recovery time and recovery point objectives, evidence of recent successful restore testing, and the procedure for Brightline to independently validate recovery of its patient records? Please also describe your infrastructure redundancy (including warm-site or equivalent cloud failover arrangements where applicable), disaster recovery failover capabilities, emergency power arrangements and evidence of successful failover testing.
+   - **Purpose:** Verify recoverability and operational resilience to protect continuity of care. Clinic-level power arrangements and the local USB backup remain Brightline's responsibility; no clinic power deficiency is assumed.
+5. **Privileged access and audit logging (F06):** What controls does DentaCloud support for separate administrative accounts, least privilege, time-limited privileged access, MFA and audit logging? Please provide supporting documentation, sample redacted audit logs and associated licensing costs.
+   - **Purpose:** Validate the technical feasibility and cost of restricting contractor privileges while maintaining operational continuity and individual accountability.
 
 ## Supplemental Portfolio Material — Google Sheets
 
