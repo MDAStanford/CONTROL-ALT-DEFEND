@@ -35,7 +35,7 @@ As Brightline Dental's first GRC analyst, evaluate the findings from the first t
 
 ## D1 — Top Five Risk Register
 
-Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addressed as a separate governance action. Risk score = likelihood × impact, each rated 1–5. Qualitative planning estimates for the coming year, subject to validation. Proposed severity bands: Low 1–4; Medium 5–9; High 10–15; Critical 16–25. Scores represent adverse-event exposure under current controls, not the probability that a confirmed finding exists.
+Risk score = likelihood × impact (1–5 each). Low: 1–4; Medium: 5–9; High: 10–15; Critical: 16–25.
 
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
