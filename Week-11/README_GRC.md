@@ -5,11 +5,6 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Assessment complete — five prioritized risks, board summary, vendor questionnaire and risk exposure visualization completed; two-page submission prepared and verified.
-
-## Scenario
-
-As Brightline Dental's first GRC analyst, evaluate the findings from the first two weeks and brief the owner and board in January. Answer two questions: "Are we OK?" and "What is the one initiative we should fund next year?"
 
 ## Executive Risk Overview — Current Risk Exposure
 
@@ -45,60 +40,19 @@ Risk score = likelihood × impact (1–5 each). Low: 1–4; Medium: 5–9; High:
 | R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
 | R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Operations Manager | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 
-### F01 — Assessment rationale
+### Risk and cost assumptions
 
-- Likelihood 3 (Possible): inability to locate the BAA is confirmed; absence of an executed agreement and resulting adverse events are not confirmed.
-- Impact 5 (Severe): significant regulatory and financial exposure, with potential patient-care disruption if broader vendor contractual uncertainty compromises continued access to patient records. A missing BAA does not by itself establish service disruption.
-- Score 15/25 (High under the proposed scale).
-- Cost: $2,500 market-based allowance for external legal review, drafting or negotiation, including contingency; not a quote. Actual incremental expense may be lower if an existing agreement is located. Published pricing benchmarks: [General Legal BAA services](https://general.legal/services/hipaa-baas), [commercial legal service pricing](https://reco.legal/pricing).
+Estimates are first-year planning allowances, not quotes. Confirm licensing, recurring costs and vendor capabilities before committing funds.
 
-### F02 — Assessment rationale
+| Risk | Scoring rationale | Cost basis |
+|---|---|---|
+| R03 | Ongoing personal messaging exposes sensitive PHI; no breach confirmed. | Six reception users (two per clinic) × $24/month × 12 = $1,728; $1,000 setup, $1,000 training/policy, $272 contingency. [Pricing](https://sprucehealth.com/plans). |
+| R05 | Unrestricted administrative access presents organization-wide exposure; no misuse confirmed. | $1,000 assessment, $1,500 configuration, $1,000 approval/testing, $1,500 legal review, $500 contingency. Assumes existing tools; additional privileged-access licensing unverified. |
+| R02 | Shared accounts are an ongoing practice and undermine accountability; no unauthorized access confirmed. | 32 hours × $125/hour + $1,000 contingency. Assumes existing features; confirm additional licensing. [IT pricing benchmark](https://clutch.co/it-services/msp/pricing). |
+| R01 | BAA cannot be located; its absence is not confirmed. Potential regulatory and contractual exposure is severe. | $2,500 legal review/negotiation allowance. [BAA pricing](https://general.legal/services/hipaa-baas), [legal services benchmark](https://reco.legal/pricing). |
+| R04 | Backup safeguards and recovery are unverified; data loss or disruption is not confirmed. | $1,000 hardware, $500 storage, $500 software, $2,000 configuration/testing, $1,500 recovery procedures/testing, $500 contingency. [Cloud pricing](https://www.backblaze.com/cloud-storage/pricing), [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance). |
 
-- Likelihood 4 (Likely): shared credentials are an ongoing practice at all three clinics; misuse or unauthorized access is not confirmed.
-- Impact 4 (Major): loss of accountability, potentially unauthorized PHI access and impaired investigation or offboarding.
-- Score 16/25 (Critical under the proposed scale).
-- Operations owns business access decisions; IT implements approved controls and Compliance monitors effectiveness.
-- Cost: estimated 32 hours at $125/hour ($4,000) plus $1,000 contingency for configuration, provisioning, documentation, training and testing. One-time implementation allowance assumes required features are included in the current subscription; incremental recurring licensing remains unverified. Benchmark: [Clutch IT services pricing](https://clutch.co/it-services/msp/pricing). Estimated hours are planning assumptions, not a quote.
-- Vendor validation: availability and incremental licensing costs of individual identities, RBAC and MFA.
-
-### F03 — Assessment rationale
-
-- Likelihood 4 (Likely): recurring patient communications through personal accounts across an unmanaged channel create persistent exposure to misdirection, uncontrolled retention or device compromise; an unauthorized disclosure has not been established. Rating increased during final consistency review.
-- Impact 5 (Severe): credible severe PHI exposure scenario affecting sensitive X-rays, patient trust and regulatory exposure; not a confirmed breach.
-- Score 20/25 (Critical under the proposed scale).
-- Compliance/Privacy Officer owns the risk; Operations enforces approved practices; IT implements controls. DentaCloud is not presumed responsible for employee use of personal messaging.
-- Cost: $4,000 first-year allowance: six assumed authorized users (two front-desk/reception staff per clinic responsible for patient communications) × $24/month × 12 = $1,728; $1,000 configuration/testing; $1,000 policy/training; $272 contingency. Recurring base licensing $1,728/year before fees and taxes; seat count, secure imaging exchange, existing DentaCloud features, BAA and final pricing must be validated. Benchmark: [Spruce Health published plans](https://sprucehealth.com/plans). Use approved secure messaging rather than ordinary SMS for sensitive images.
-- Review prior communications for potential unauthorized disclosures, preserve relevant evidence and use an approved interim patient communication workflow.
-
-### F04 + F05 — Assessment rationale
-
-- Both findings are consolidated as a single backup protection and recovery risk while retaining traceability.
-- Likelihood 3 (Possible): controls are deficient or unverified; loss, theft and recovery failure are not established.
-- Impact 4 (Major): significant clinic disruption, potential data loss or PHI disclosure; catastrophic or permanent loss is not assumed.
-- Score 12/25 (High under the proposed scale).
-- Operations Manager owns the combined backup protection and recovery risk and defines acceptable downtime and data loss; IT executes backup safeguards and recovery testing; Compliance/Privacy Officer verifies PHI protection requirements; DentaCloud provides cloud recovery evidence.
-- Immediately physically secure the USB backup; maintain recoverability until a validated replacement exists. Verify encryption, access restrictions, protected off-site copies and recovery objectives; document restore results periodically.
-- Cost: $6,000 first-year estimate: $1,000 local hardware, $500 cloud storage, $500 backup software, $2,000 configuration/initial restore tests, $1,500 recovery procedures/periodic testing, $500 contingency. Cloud and software allowances recur; ongoing testing labor also needs funding. Sizing, retention, compatibility, BAA and final costs remain subject to validation. Cloud benchmark: [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [BAA eligibility](https://www.backblaze.com/cloud-storage/compliance); other line items are preliminary planning allowances.
-
-### F06 — Assessment rationale
-
-- Likelihood 4 (Likely): concentrated unrestricted administrative access and absent security clauses increase exposure to human error, credential compromise or misuse; no malicious activity is established.
-- Impact 5 (Severe): privileged access creates an organization-wide potential blast radius, including PHI and clinic operations.
-- Score 20/25 (Critical under the proposed scale).
-- Operations owns business access authorization; business owner approves contract changes; Compliance defines safeguards; IT implements approved controls under independent oversight. Contractor cannot approve their own access.
-- Immediately review and restrict unnecessary privileges through controlled changes that preserve service continuity; maintain independent emergency administrative access.
-- Cost: $5,500 one-time planning allowance: $1,000 access assessment, $1,500 admin/MFA/logging configuration, $1,000 access approvals/emergency access/testing, $1,500 contract/legal review, $500 contingency. Assumes 28 IT hours at $125/hour and existing tooling; incremental PAM licensing and ongoing administration remain unverified. IT and legal benchmarks are cited above.
-
-**Current estimated first-year treatment total:** $23,000; $2,000 nominal headroom before unverified incremental license costs. This is a planning total, not approved spending or a binding quote. F07 is addressed separately below; the coordinated remediation program is the selected funding recommendation.
-
-### F07 — Governance action (outside top five)
-
-The last risk assessment was conducted in 2023. A stale assessment can leave emerging threats, control changes and compliance gaps unidentified. Important but lower immediate urgency than the five identified operational and privacy risks; no evidence of an incident solely from the assessment date.
-
-- Owner: Compliance/Privacy Officer.
-- Treatment: complete a comprehensive, documented risk assessment within 30–60 days; establish a recurring review cadence and reassess following significant changes.
-- Cost: perform internally where feasible; incremental external expense not yet estimated, and internal staff time is not free.
-- This initial two-week assessment is a starting point, not a substitute for a comprehensive assessment.
+**F07:** Compliance should update the 2023 risk assessment within 30–60 days; incremental costs remain unestimated.
 
 ## D2 — Executive Board Summary
 
@@ -132,7 +86,7 @@ Projection: R02 16 → 8; R05 20 → 10; R03 remains critical until separately t
 
 ## D3 — DentaCloud Vendor Questionnaire
 
-Five questions approved by the analyst. Request written responses, supporting evidence and pricing where applicable; no vendor capabilities or responses are assumed.
+Request written responses, supporting evidence and pricing where applicable.
 
 1. **BAA and contractual assurance (F01):** Can you provide our executed Business Associate Agreement, together with the contractual terms governing patient data export, return and deletion upon service termination?
    - **Purpose:** Validate HIPAA contractual assurance and address vendor dependency and business continuity.
