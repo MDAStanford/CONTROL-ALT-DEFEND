@@ -5,7 +5,7 @@
 **Role:** GRC Analyst  
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
-**Status:** Work in progress — seven findings assessed; top-five risk register populated; board summary drafted and vendor questionnaire approved; risk exposure visualization completed; final two-page submission and additional Google Sheets reports pending
+**Status:** Assessment complete — five prioritized risks, board summary, vendor questionnaire and risk exposure visualization completed; two-page submission prepared and verified.
 
 ## Scenario
 
@@ -37,11 +37,11 @@ Five prioritized risk entries; F04 and F05 are consolidated, and F07 is addresse
 
 | Risk ID | Finding(s) | Business risk | Likelihood | Impact | Score | Owner | Treatment | Rough cost |
 |---|---|---|---:|---:|---:|---|---|---:|
-| R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
-| R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
 | R03 | F03 | Personal WhatsApp use exposes PHI to unauthorized disclosure, uncontrolled retention and limited incident investigation. | 4 | 5 | 20 | Compliance/Privacy Officer | Mitigate: stop personal WhatsApp use; implement approved secure messaging, policy and staff training; assess past exposure. | $4,000 (year 1) |
-| R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Operations Manager | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 | R05 | F06 | Unrestricted contractor administrative access and inadequate contractual safeguards expose Brightline to PHI compromise, unauthorized changes and operational dependency. | 4 | 5 | 20 | Operations Manager | Mitigate: least privilege, separate admin accounts, MFA, time-limited privileges, logging, emergency access and contractual security clauses. | $5,500 |
+| R02 | F02 | Shared credentials undermine accountability, increasing exposure to unauthorized PHI access, ineffective offboarding and unreliable incident investigations. | 4 | 4 | 16 | Clinic Operations Manager | Mitigate: individual accounts, RBAC, MFA and formal access lifecycle procedures; IT implements with Compliance oversight. | $5,000 |
+| R01 | F01 | Potential HIPAA noncompliance and inadequate vendor contractual assurance for PHI, with regulatory, financial and continuity exposure. | 3 | 5 | 15 | Compliance/Privacy Officer | Mitigate: immediately locate and validate the BAA or execute a new one; business owner approves contract. | $2,500 |
+| R04 | F04, F05 | Inadequately protected backups and untested recovery expose Brightline to data loss, unauthorized PHI disclosure and prolonged interruption of clinical operations. | 3 | 4 | 12 | Operations Manager | Mitigate: secure and encrypt local backups, establish protected off-site backups, validate DentaCloud recovery capabilities and periodically test restores. | $6,000 (year 1) |
 
 ### F01 — Assessment rationale
 
@@ -104,7 +104,12 @@ The last risk assessment was conducted in 2023. A stale assessment can leave eme
 
 **Funding recommendation:** Approve one coordinated security and compliance remediation program, with privileged access modernization and secure patient communications as immediate priorities, followed by the remaining coordinated workstreams. Three of the five assessed risks are critical: unrestricted contractor access (20/25), personal patient messaging (20/25) and shared credentials (16/25). Two are high: vendor contractual assurance (15/25) and backup protection/recovery (12/25). These are assessed exposures, not confirmed breaches.
 
-If the board can fund only one capability, prioritize **Identity & Privileged Access Modernization ($10,500)**: it addresses two critical risks (R02 and R05) and establishes individual accountability, least privilege and MFA as foundations for safe access to PHI. This does not defer immediate containment of unsafe patient messaging or other mandatory compliance corrections.
+**The ONE capability to fund first: Identity and Access Management (IAM) — $10,500.**
+
+- Individual accounts, RBAC, MFA and access lifecycle management (R02): $5,000.
+- Privileged access modernization and contractor safeguards (R05): $5,500.
+
+> For 42% of the available budget, successful implementation is projected to reduce the number of critical risks from three to one (67% reduction by count). Other immediate containment and required compliance corrections must proceed.
 
 | Program workstream | Estimated first-year cost |
 |---|---:|
@@ -152,10 +157,10 @@ Current: 3 critical and 2 high. Projected: 0 critical, 2 high and 3 medium. Targ
 
 ## Supplemental Portfolio Material — Google Sheets
 
-The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. Financial analysis and projected risk reduction reports remain planned. Residual risk targets are approved for planning; control implementation and validation remain pending.
+The [Google Sheets risk register and heat map](https://docs.google.com/spreadsheets/d/1FQfXcsOPgnStiKk6kcYmVGcsj4ynP2QcBqimx8Yjf2s/edit) provide the working data and formula-driven risk exposure report (access subject to existing sharing permissions). The embedded image above is a static snapshot for portfolio readers. The heat map is the sole supplemental visualization; no additional reports are required. Residual risk targets are approved for planning; control implementation and validation remain pending.
 
 ## Submission
 
-The official assessment will be limited to two pages: a concise top-five risk register and five vendor questions on one page, with a one-page board summary on the other. Verify in the rendered PDF that the direct answer to “Are we OK?” appears within the first three lines of the board summary, and that the document has exactly two pages with no clipping or overflow. Keep detailed rationales, residual risk analysis, pricing benchmarks and Google Sheets reports/source data as supplemental portfolio materials.
+The official two-page assessment is prepared separately for blind marking: a concise top-five risk register and five vendor questions on page one, with the board summary on page two. The rendered PDF has been checked for page count, readability and the direct answer to “Are we OK?” within the first three lines of the board summary. Detailed rationales, residual risk analysis, pricing benchmarks and the Google Sheets risk register and heat map are supplemental portfolio materials.
 
 *Fictional training case for Control + Alt + Defend; not a production assessment.*
