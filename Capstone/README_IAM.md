@@ -1,4 +1,4 @@
-# Week 11 — IAM Capstone: Pre-Audit Access Review
+# IAM Capstone: Pre-Audit Access Review
 
 **Organization:** Fictional 150-person company  
 **Review date:** December 14, 2026  

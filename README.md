@@ -14,6 +14,11 @@ Weekly security scenario responses demonstrating Identity & Access Management (I
 | 08 — The Policy Nobody Follows | — | [README_GRC](Week-08/README_GRC.md) | Published |
 | 09 — Too Many Keys to the Kingdom / The Smart Reminders Launch | [README_IAM](Week-09/README_IAM.md) | [README_GRC](Week-09/README_GRC.md) | IAM D1–D5 and bonus complete; GRC D1–D5 and bonus complete; final review pending |
 
+## Capstone projects
+
+- [IAM Capstone — Pre-Audit Access Review](Capstone/README_IAM.md)
+- [GRC Capstone — Are We OK?](Capstone/README_GRC.md)
+
 ## Structure
 
 Week folders use clearly labeled README files for IAM and GRC responses. Earlier files remain unchanged.

@@ -1,4 +1,4 @@
-# Week 11 — GRC Capstone: Are We OK?
+# GRC Capstone: Are We OK?
 
 **Organization:** Brightline Dental (fictional US dental group)  
 **Scope:** 3 clinics, 45 staff; HIPAA-regulated patient information  
