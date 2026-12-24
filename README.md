@@ -13,6 +13,16 @@ Weekly security scenario responses demonstrating Identity & Access Management (I
 | 07 — The $90,000 Security Budget | — | [README_GRC](Week-07/README_GRC.md) | Published |
 | 08 — The Policy Nobody Follows | — | [README_GRC](Week-08/README_GRC.md) | Published |
 | 09 — Too Many Keys to the Kingdom / The Smart Reminders Launch | [README_IAM](Week-09/README_IAM.md) | [README_GRC](Week-09/README_GRC.md) | IAM D1–D5 and bonus complete; GRC D1–D5 and bonus complete; final review pending |
+| 10 — Identity Lifecycle and Privacy Incident Assessment | [IAM — The Automation That Got It Wrong](Week-10/README_IAM.md) | [GRC — Is It a Breach?](Week-10/README_GRC.md) | IAM and GRC responses complete; executive dashboard published |
+| 11 — Northwind: Closing the Year | [IAM workspace](Week-11/README_IAM.md) | [GRC workspace](Week-11/README_GRC.md) | Challenge brief recorded; responses not started |
+
+## Weekly challenge rubric
+
+Each challenge is scored from 1–5 on:
+
+- **Accuracy:** Did the response identify what matters?
+- **Reasoning:** Does it explain why, not just what?
+- **Communication:** Could a busy manager understand it in 60 seconds?
 
 ## Capstone projects
 

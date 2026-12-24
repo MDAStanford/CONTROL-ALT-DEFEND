@@ -2,7 +2,7 @@
 
 **Organization:** Northwind Health (simulated case study)
 **Review date:** December 7, 2026
-**Status:** Work in progress
+**Status:** IAM and GRC responses complete; executive dashboard published
 
 - [IAM — The Automation That Got It Wrong](README_IAM.md)
 - [GRC — Is It a Breach?](README_GRC.md)
