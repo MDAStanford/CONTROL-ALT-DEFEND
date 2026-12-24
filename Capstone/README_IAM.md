@@ -4,6 +4,8 @@
 **Review date:** December 14, 2026  
 **Status:** Assessment complete; proposed remediation
 
+Containment actions described below are assumptions within this fictional exercise, not verified production changes.
+
 ## D1 — Ranked Account Findings
 
 | Rank / Account | Finding | Risk and justification | Remediation | Owner |
@@ -28,7 +30,7 @@ Our access review identified an enabled privileged account, `d.grant`, belonging
 
 Given its administrative and VPN privileges, my primary concern is potential unauthorized access to and exfiltration of sensitive company information.
 
-I have disabled the account, revoked active sessions and preserved audit logs under authorized emergency containment procedures. I am requesting approval today to proceed with a formal Information Security investigation of post-termination activity.
+In this scenario, the account has been disabled, active sessions revoked, and audit logs preserved under authorized emergency containment procedures. I am requesting approval today to proceed with a formal Information Security investigation of post-termination activity.
 
 Given the additional deficiencies identified, I recommend a targeted company-wide access review before the January audit, with department head sign-off and documentation of remediation and outstanding risks.
 

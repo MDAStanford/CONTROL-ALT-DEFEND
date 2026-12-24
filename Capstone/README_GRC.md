@@ -6,6 +6,8 @@
 **Assessment date:** December 19, 2026  
 **Available funding:** $25,000  
 
+**Status:** Scenario-based risk assessment; findings, costs, and remediation proposals are illustrative. No remediation implementation or compliance determination is claimed.
+
 ## Executive Risk Overview — Current Risk Exposure
 
 ![Brightline Dental current risk exposure: three critical risks (R02, R03 and R05) and two high risks (R01 and R04)](assets/risk-heat-map.png)
