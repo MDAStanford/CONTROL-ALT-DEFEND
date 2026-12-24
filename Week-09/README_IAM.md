@@ -4,6 +4,8 @@
 **Review Date:** November 30, 2026  
 **Insurance Renewal Deadline:** December 18, 2026
 
+**Status:** Scenario-based recommendations only; no remediation or insurance-renewal outcome is documented. The December 18, 2026 renewal deadline has passed. D5 is an illustrative response conditional on successful remediation, not a reported result.
+
 ## D1 — Global Administrator Access Review
 
 Cut standing human Global Admins to zero (keeping two cloud-only break-glass accounts and two JIT-eligible admin accounts), move daily operations to least-privilege roles, and migrate the backup service account off legacy password authentication.

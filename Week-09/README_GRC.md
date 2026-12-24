@@ -5,6 +5,8 @@
 **Target launch:** January 15, 2027  
 **Scope:** 400 clinics; approximately 1.2 million patients.
 
+**Status:** Scenario response and conditional launch recommendation only; no production approval, implementation, or launch outcome is represented.
+
 ## D1: Data review
 
 **Assignment:** Evaluate every export field for necessity and identify additional information that could improve prediction.
