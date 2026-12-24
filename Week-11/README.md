@@ -11,7 +11,7 @@
 Choose one challenge for your path or work on more than one:
 
 - Ransomware incident on December 8: review and learn from the incident.
-- Annual phishing tests: assess what the results show.
+- [GRC — What the Phishing Numbers Really Say](README_GRC.md): assess the year of phishing-test results.
 - Sign-in rules: check whether the rules work as expected.
 - Cloud accounts: investigate five accounts Finance found on the company card.
 
@@ -32,4 +32,4 @@ After completing the challenge, turn your work into a short GitHub README coveri
 - [IAM working file](README_IAM.md)
 - [GRC working file](README_GRC.md)
 
-The copied challenge brief does not include incident evidence, phishing metrics, Conditional Access settings, or details about the five cloud accounts. Add any additional challenge-thread facts before analyzing; do not invent them.
+The GRC phishing challenge details and metrics are recorded in the [GRC working file](README_GRC.md). The brief names the other paths but does not include their incident evidence, Conditional Access settings, or cloud-account details; add any additional challenge-thread facts before analyzing those paths.
