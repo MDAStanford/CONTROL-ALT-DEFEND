@@ -1,12 +1,15 @@
 # Week 11 — GRC Working Notes
 
-**Challenge title:** Awaiting challenge brief
+- **Challenge:** Northwind: Closing the Year
+- **Status:** Learner draft not started
 
-**Status:** Blank workspace; no analysis written.
+## Selected challenge path
+
+[Choose one or more options from the Week 11 overview.]
 
 ## Challenge prompt
 
-[Paste or link the challenge instructions.]
+[Record the relevant challenge facts or link the source.]
 
 ## My understanding and scope
 
@@ -18,7 +21,7 @@
 
 ## Questions and unknowns
 
-[What information, evidence, or expertise is needed?]
+[What information, evidence, or expertise is needed? Separate known facts from assumptions.]
 
 ## My recommendation
 
@@ -27,6 +30,10 @@
 ## Evidence and follow-up
 
 [What should be validated, by whom, and what would show the issue is addressed?]
+
+## Self-check
+
+[Score your draft from 1–5 for accuracy, reasoning, and communication. What would strengthen it?]
 
 ## Questions for review
 

@@ -1,12 +1,15 @@
 # Week 11 — IAM Working Notes
 
-**Challenge title:** Awaiting challenge brief
+- **Challenge:** Northwind: Closing the Year
+- **Status:** Learner draft not started
 
-**Status:** Blank workspace; no analysis written.
+## Selected challenge path
+
+[Choose one or more options from the Week 11 overview.]
 
 ## Challenge prompt
 
-[Paste or link the challenge instructions.]
+[Record the relevant challenge facts or link the source.]
 
 ## My understanding
 
@@ -18,7 +21,7 @@
 
 ## Questions and unknowns
 
-[What needs clarification or evidence?]
+[What needs clarification or evidence? Separate known facts from assumptions.]
 
 ## My response
 
@@ -27,6 +30,10 @@
 ## Evidence or validation
 
 [What would confirm that your conclusion or proposed action is correct?]
+
+## Self-check
+
+[Score your draft from 1–5 for accuracy, reasoning, and communication. What would strengthen it?]
 
 ## Questions for review
 
