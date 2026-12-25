@@ -2,8 +2,8 @@
 
 **Organization:** Northwind Health (simulated case study)  
 **Scenario date:** December 21, 2026  
-**Last updated:** December 24, 2026  
-**Status:** Work in progress — Deliverable 1 partially complete.
+**Last updated:** December 25, 2026  
+**Status:** Work in progress — Deliverable 1 complete; subsequent deliverables pending.
 
 ## Deliverable 1 — Conditional Access gap assessment
 
@@ -48,18 +48,17 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 
 | Policy | State | Risk | Finding / rationale |
 |---|---|---|---|
-| CA01 — Require MFA for everyone | On | Pending final review | Account and trusted location bypasses assessed above; remaining policy coverage and permitted MFA methods still to be reviewed. |
+| CA01 — Require MFA for everyone | On | **HIGH** | Excessive account and trusted location exclusions undermine the primary MFA policy; S1, S3 and S5 demonstrate successful password-only or no-MFA authentication. Legitimate emergency exceptions remain necessary. Any-method MFA also leaves residual phishing exposure, addressed separately under CA03 and the bonus. |
 | CA02 — Block legacy authentication | Report-only | **HIGH** | Unenforced since March 3, 2026; S2 confirms a successful legacy sign-in that the policy would have blocked. Printer dependencies must be addressed before enforcement. |
 | CA03 — Phishing-resistant MFA for admins | On | **HIGH** | Seven privileged administrators across Privileged Role Administrator, Exchange Administrator and Intune Administrator roles are outside scope; S4 demonstrates SMS MFA for an Exchange Administrator. Immediate controlled remediation is warranted. |
 | CA04 — Block sign-ins outside US and UK | On | **MEDIUM** | Broad group and trusted location exclusions undermine geographic restriction. The additional weakness is rated Medium as a supplementary control; the suspicious CEO sign-in and unverified hosting range are separately rated High. |
-| CA05 — Block high-risk sign-ins | On | Pending | Assessment not yet completed. |
-| CA06 — Managed device requirement for patient portal admins | Off | Pending | Assessment not yet completed. |
+| CA05 — Block high-risk sign-ins | On | **HIGH** | All 14 excluded accounts bypass the policy even when Entra detects high sign-in risk. Legitimate emergency exceptions do not justify blanket exclusions. The risk classifications of the supplied sign-ins are not known. |
+| CA06 — Managed device requirement for patient portal admins | Off | **MEDIUM** | Disabled since creation in June; the portal admin console lacks enforcement of this device requirement. Scope is limited to portal administrators and no suspicious unmanaged-device activity is supplied. Validate compensating controls; escalate to High if inadequate controls or suspicious access are identified. |
 
-Ratings are provisional until final review. Account-level and policy-level findings describe overlapping exposures and should not be counted as independent incidents.
+**Policy assessment complete:** 4 High and 2 Medium. CA06 was revised from High to Medium pending validation of compensating controls. Ratings reflect current evidence and may change if investigation reveals additional exposure. Account-level and policy-level findings describe overlapping exposures and should not be counted as independent incidents.
 
 ## Remaining deliverables
 
-- Deliverable 1: Assess CA05 and CA06; finalize CA01 and consolidate findings.
 - Deliverable 2 — Sign-in investigation and triage: Pending final prioritization and immediate response decisions.
 - Deliverable 3 — Exclusions governance: Pending.
 - Deliverable 4 — Safe change plan: Pending.
