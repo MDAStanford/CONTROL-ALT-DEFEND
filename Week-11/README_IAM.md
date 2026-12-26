@@ -2,7 +2,7 @@
 
 **Organization:** Northwind Health (simulated case study)  
 **Scenario date:** December 21, 2026  
-**Last updated:** December 25, 2026  
+**Last updated:** December 26, 2026  
 **Status:** Complete — all five deliverables and bonus.
 
 ## Deliverable 1 — Conditional Access gap assessment
@@ -52,7 +52,7 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 | CA02 — Block legacy authentication | Report-only | **HIGH** | Unenforced since March 3, 2026; S2 confirms a successful legacy sign-in that the policy would have blocked. Printer dependencies must be addressed before enforcement. |
 | CA03 — Phishing-resistant MFA for admins | On | **HIGH** | Seven privileged administrators across Privileged Role Administrator, Exchange Administrator and Intune Administrator roles are outside scope; S4 demonstrates SMS MFA for an Exchange Administrator. Immediate controlled remediation is warranted. |
 | CA04 — Block sign-ins outside US and UK | On | **MEDIUM** | Broad group and trusted location exclusions undermine geographic restriction. The additional weakness is rated Medium as a supplementary control; the suspicious CEO sign-in and unverified hosting range are separately rated High. |
-| CA05 — Block high-risk sign-ins | On | **HIGH** | All 14 excluded accounts bypass the policy even when Entra detects high sign-in risk. Legitimate emergency exceptions do not justify blanket exclusions. The risk classifications of the supplied sign-ins are not known. |
+| CA05 — Block high-risk sign-ins | On | **HIGH** | All 14 excluded accounts bypass the policy even when Entra detects high sign-in risk. The two emergency accounts need a deliberate exception to prevent lockout during an incident; that does not justify blanket exclusions for other identities. The risk classifications of the supplied sign-ins are not known. |
 | CA06 — Managed device requirement for patient portal admins | Off | **MEDIUM** | Disabled since creation in June; the portal admin console lacks enforcement of this device requirement. Scope is limited to portal administrators and no suspicious unmanaged-device activity is supplied. Validate compensating controls; escalate to High if inadequate controls or suspicious access are identified. |
 
 **Policy assessment complete:** 4 High and 2 Medium. CA06 was revised from High to Medium pending validation of compensating controls. Ratings reflect current evidence and may change if investigation reveals additional exposure. Account-level and policy-level findings describe overlapping exposures and should not be counted as independent incidents.
@@ -64,22 +64,22 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 | 1 | S1 — CEO | Critical; immediate | Verify sign-in legitimacy with the CEO through a trusted channel, investigate the conflicting location and preserve relevant logs. Contain unauthorized access if indicated, including revoking sessions and securing the account. |
 | 2 | S2 — Legacy authentication | High; immediate investigation | Investigate the 41-account activity and successful svc-scanner authentication. Validate who initiated it, its origin and timing, the account's business purpose, operational dependencies and continuity impact before deciding on containment. A successful authentication is not proof of compromise. |
 | 3 | S3 — Sales | High; urgent | Validate the password-only sign-in with the user, review location and device evidence, investigate potential compromise and contain unauthorized access if indicated. |
-| 4 | S5 — Billing | High; prompt | Investigate the office sign-in without MFA and verify legitimate activity and authentication controls. Remediate the trusted-location MFA bypass through controlled change. |
-| 5 | S4 — Exchange Administrator | Lower immediate concern; follow-up | No immediate incident response warranted on the supplied evidence. Review the use of SMS MFA and extend phishing-resistant coverage to this role. |
-| 6 | S6 — Former contractor | Low investigation priority | The account is already disabled; no immediate containment is required. Review the failed activity, confirm whether the contractor is expected to return, and complete deprovisioning if no longer required. |
+| 4 | S4 — Exchange Administrator | Control weakness; follow-up | The home sign-in using SMS MFA is not suspicious on the supplied evidence. Review authentication strength and extend phishing-resistant MFA to this privileged role. |
+| 5 | S6 — Former contractor | Low investigation priority | The account is already disabled; no immediate containment is required. Review the failed activity in the context of the suspicious hosting-provider range, confirm whether the contractor is expected to return, and complete deprovisioning if no longer required. |
+| 6 | S5 — Billing | Apparently benign sign-in; high policy risk | The office browser sign-in is consistent with the current policy configuration. No immediate incident response is warranted absent additional suspicious evidence. Remediate the trusted-location MFA bypass through controlled change. |
 
-S4 and S6 do not warrant immediate incident response based on the available evidence, although both warrant follow-up. No compromise is presumed confirmed.
+**Investigate today:** S1, S2 and S3, in that order. **Apparently legitimate sign-ins:** S4 and S5; both expose control weaknesses requiring remediation. S6 was blocked because the account was disabled and requires lower-priority follow-up, not immediate containment. No compromise is presumed confirmed.
 
 ## Deliverable 3 — Exclusions done right
 
 | Accounts | Disposition | Replacement controls / justification |
 |---|---|---|
-| breakglass-01, breakglass-02 | Retain | Emergency access only, with credential safeguards, monitoring and periodic testing. |
+| breakglass-01, breakglass-02 | Retain | Emergency access only. Retain explicit exclusions from CA01, CA03, CA04 and CA05 to avoid emergency lockout, with credential safeguards, monitoring and periodic testing. CA02 remains applicable. |
 | svc-scanner, svc-legacyapp, svc-teams-room-1, svc-teams-room-2, svc-backup365 | Conditional retention | Validate dependencies and authentication methods. Replace blanket exclusions with narrowly scoped, documented exceptions or suitable alternative non-interactive authentication where supported. |
 | d.whitfield | Remove | Travel does not justify bypassing MFA. Validate a suitable MFA method and enforce it. |
 | j.lee, k.osei, p.ramos | Remove | Resolve MFA difficulties using approved alternative methods before removing exclusions. |
 | c.nguyen-ext | Remove | Maintain disabled status, confirm contractor status, and deprovision if no longer required, subject to retention requirements. |
-| test.user1, test.user2 | Conditional retention | Require documented testing needs, restricted permissions, a designated owner and an expiration date; remove exclusions when testing ends. |
+| test.user1, test.user2 | Disable and remove exclusions pending validation | Disable both accounts and remove their blanket exclusions until ownership and business need are verified. Re-enable only for approved testing with restricted permissions, a designated owner, narrowly scoped controls and an expiration date. |
 
 **Exclusion governance:** Every exception must have a documented business justification, designated owner, formal approval, minimum necessary scope, compensating controls, periodic review and an expiration date where applicable.
 
@@ -89,7 +89,7 @@ Use a risk-based combination of immediate remediation for urgent security exposu
 
 | Required change | Validation and implementation |
 |---|---|
-| Enable CA02 — block legacy authentication | Review legacy authentication and report-only logs, identify scanner and other service dependencies, and test alternative authentication with the business owners. Pilot enforcement and validate scan-to-email functionality before switching on the policy for all users. |
+| Enable CA02 — block legacy authentication | Review legacy authentication and report-only logs, identify scanner and other service dependencies, and test alternative authentication with business owners. CA02 applies to all users with no exclusions: before full enforcement, migrate svc-scanner off legacy IMAP/SMTP and verify scan-to-email functionality. If migration cannot be completed first, approve a narrowly scoped, time-limited svc-scanner exception on CA02 with compensating controls and a migration deadline. Resolve other legitimate legacy dependencies, pilot enforcement, verify functionality and then enable CA02 for its intended scope. |
 | Remove 203.0.113.0/24 from Trusted IPs | Identify any affected legitimate services using sign-in logs, simulate the impact of removing trust under the applicable policies, test with pilot users and remove the trusted designation. Verify that affected sign-ins receive the intended controls. |
 | Remove CEO and Sales MFA exclusions | Validate MFA enrollment and suitable alternative methods, notify affected users, test sign-ins and remove the exclusions. Verify successful MFA and continued legitimate business access. |
 
@@ -101,7 +101,7 @@ Use a risk-based combination of immediate remediation for urgent security exposu
 
 ## Deliverable 5 — CIO communication
 
-Our assessment has identified gaps in MFA coverage, presenting an opportunity to reduce our attack surface and strengthen our overall security posture. We have identified and prioritized risks and developed a remediation plan based on urgency and business impact. We will stage and validate changes to minimize operational disruption and maintain business continuity.
+No. Our assessment has identified gaps in MFA coverage, presenting an opportunity to reduce our attack surface and strengthen our overall security posture. We have identified and prioritized risks and developed a remediation plan based on urgency and business impact. We will stage and validate changes to minimize operational disruption and maintain business continuity.
 
 ## Bonus — Phishing-resistant MFA
 
