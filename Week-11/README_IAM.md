@@ -101,7 +101,13 @@ Use a risk-based combination of immediate remediation for urgent security exposu
 
 ## Deliverable 5 — CIO communication
 
-No. Our assessment has identified gaps in MFA coverage, presenting an opportunity to reduce our attack surface and strengthen our overall security posture. We have identified and prioritized risks and developed a remediation plan based on urgency and business impact. We will stage and validate changes to minimize operational disruption and maintain business continuity.
+No. Our assessment has identified significant gaps in MFA coverage, including 14 excluded accounts, an unjustified trusted hosting-provider IP range, and an unenforced legacy authentication policy.
+
+Our immediate priorities are investigating the suspicious CEO sign-in, the legacy authentication attempts targeting 41 accounts, including a successful scanner service account sign-in, and the password-only Sales sign-in.
+
+We will remove unjustified MFA exemptions, revoke trust in the hosting-provider IP range, and enforce legacy authentication restrictions after validating critical service dependencies.
+
+We will stage and validate changes based on urgency and business impact to minimize operational disruption, protect critical services, and maintain business continuity.
 
 ## Bonus — Phishing-resistant MFA
 
