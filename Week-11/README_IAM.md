@@ -3,7 +3,7 @@
 **Organization:** Northwind Health (simulated case study)  
 **Scenario date:** December 21, 2026  
 **Last updated:** December 25, 2026  
-**Status:** Work in progress — Deliverable 1 complete; subsequent deliverables pending.
+**Status:** Complete — all five deliverables and bonus.
 
 ## Deliverable 1 — Conditional Access gap assessment
 
@@ -23,14 +23,14 @@ All 14 members are excluded from CA01 (MFA), CA04 (geographic controls) and CA05
 | svc-teams-room-2 | **MEDIUM** | Legitimate meeting room function; continued need for all three policy exclusions has not been established. |
 | svc-backup365 | **MEDIUM** | Broad policy exclusions for a mailbox backup identity require validation of scope and authentication controls. |
 | d.whitfield | **HIGH** | Temporary CEO travel exclusion remains in place after nine months; suspicious password-only sign-in conflicts with expected location (S1). |
-| j.lee | **MEDIUM** | Password-only sign-in (S3); validate expected location, device, user recognition and the original MFA issue; escalate if compromise is indicated. |
+| j.lee | **HIGH** | Successful password-only sign-in (S3) with broad policy exclusions; validate expected location, device, user recognition and the original MFA issue; escalate if compromise is indicated. |
 | k.osei | **MEDIUM** | Validate employment, account status, recent activity and continued need for the MFA exception. No sign-in evidence supplied for this account. |
 | p.ramos | **MEDIUM** | Validate employment, account status, recent activity and continued need for the MFA exception. No sign-in evidence supplied for this account. |
-| c.nguyen-ext | **MEDIUM** | Disabled former contractor remains in the exclusions group; failed sign-in from suspicious vendor range (S6). Investigation priority is high; validate full deprovisioning and remove stale access after preserving evidence. |
+| c.nguyen-ext | **MEDIUM** | Disabled former contractor remains in the exclusions group; failed sign-in from suspicious vendor range (S6). Investigation priority is low because the account is disabled; validate full deprovisioning and remove stale access after preserving evidence. |
 | test.user1 | **HIGH** | Enabled test identity with unverified owner and business need, password last changed in 2024 and broad policy exclusions. |
 | test.user2 | **HIGH** | Same exposure as test.user1; owner and continuing business need must be established. |
 
-**Account assessment complete:** 4 High, 8 Medium and 2 Low concern. The two emergency access exclusions are accepted in principle, not recorded as security findings in themselves. Service and device identities have legitimate functions but this does not establish a need for blanket policy exclusions. Containment of active employee accounts should be proportionate to evidence; do not automatically suspend employees without validation.
+**Account assessment complete:** 5 High, 7 Medium and 2 Low concern. The two emergency access exclusions are accepted in principle, not recorded as security findings in themselves. Service and device identities have legitimate functions but this does not establish a need for blanket policy exclusions. Containment of active employee accounts should be proportionate to evidence; do not automatically suspend employees without validation.
 
 ### Trusted locations
 
@@ -57,12 +57,54 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 
 **Policy assessment complete:** 4 High and 2 Medium. CA06 was revised from High to Medium pending validation of compensating controls. Ratings reflect current evidence and may change if investigation reveals additional exposure. Account-level and policy-level findings describe overlapping exposures and should not be counted as independent incidents.
 
-## Remaining deliverables
+## Deliverable 2 — Sign-in investigation and triage
 
-- Deliverable 2 — Sign-in investigation and triage: Pending final prioritization and immediate response decisions.
-- Deliverable 3 — Exclusions governance: Pending.
-- Deliverable 4 — Safe change plan: Pending.
-- Deliverable 5 — CIO message (maximum 120 words): Pending.
-- Bonus — Phishing-resistant MFA and session theft: Pending.
+| Priority | Sign-in | Risk / urgency | Immediate response |
+|---|---|---|---|
+| 1 | S1 — CEO | Critical; immediate | Verify sign-in legitimacy with the CEO through a trusted channel, investigate the conflicting location and preserve relevant logs. Contain unauthorized access if indicated, including revoking sessions and securing the account. |
+| 2 | S2 — Legacy authentication | High; immediate investigation | Investigate the 41-account activity and successful svc-scanner authentication. Validate who initiated it, its origin and timing, the account's business purpose, operational dependencies and continuity impact before deciding on containment. A successful authentication is not proof of compromise. |
+| 3 | S3 — Sales | High; urgent | Validate the password-only sign-in with the user, review location and device evidence, investigate potential compromise and contain unauthorized access if indicated. |
+| 4 | S5 — Billing | High; prompt | Investigate the office sign-in without MFA and verify legitimate activity and authentication controls. Remediate the trusted-location MFA bypass through controlled change. |
+| 5 | S4 — Exchange Administrator | Lower immediate concern; follow-up | No immediate incident response warranted on the supplied evidence. Review the use of SMS MFA and extend phishing-resistant coverage to this role. |
+| 6 | S6 — Former contractor | Low investigation priority | The account is already disabled; no immediate containment is required. Review the failed activity, confirm whether the contractor is expected to return, and complete deprovisioning if no longer required. |
+
+S4 and S6 do not warrant immediate incident response based on the available evidence, although both warrant follow-up. No compromise is presumed confirmed.
+
+## Deliverable 3 — Exclusions done right
+
+| Accounts | Disposition | Replacement controls / justification |
+|---|---|---|
+| breakglass-01, breakglass-02 | Retain | Emergency access only, with credential safeguards, monitoring and periodic testing. |
+| svc-scanner, svc-legacyapp, svc-teams-room-1, svc-teams-room-2, svc-backup365 | Conditional retention | Validate dependencies and authentication methods. Replace blanket exclusions with narrowly scoped, documented exceptions or suitable alternative non-interactive authentication where supported. |
+| d.whitfield | Remove | Travel does not justify bypassing MFA. Validate a suitable MFA method and enforce it. |
+| j.lee, k.osei, p.ramos | Remove | Resolve MFA difficulties using approved alternative methods before removing exclusions. |
+| c.nguyen-ext | Remove | Maintain disabled status, confirm contractor status, and deprovision if no longer required, subject to retention requirements. |
+| test.user1, test.user2 | Conditional retention | Require documented testing needs, restricted permissions, a designated owner and an expiration date; remove exclusions when testing ends. |
+
+**Exclusion governance:** Every exception must have a documented business justification, designated owner, formal approval, minimum necessary scope, compensating controls, periodic review and an expiration date where applicable.
+
+## Deliverable 4 — Safe change plan
+
+Use a risk-based combination of immediate remediation for urgent security exposures and phased implementation for changes affecting business-critical services.
+
+| Required change | Validation and implementation |
+|---|---|
+| Enable CA02 — block legacy authentication | Review legacy authentication and report-only logs, identify scanner and other service dependencies, and test alternative authentication with the business owners. Pilot enforcement and validate scan-to-email functionality before switching on the policy for all users. |
+| Remove 203.0.113.0/24 from Trusted IPs | Identify any affected legitimate services using sign-in logs, simulate the impact of removing trust under the applicable policies, test with pilot users and remove the trusted designation. Verify that affected sign-ins receive the intended controls. |
+| Remove CEO and Sales MFA exclusions | Validate MFA enrollment and suitable alternative methods, notify affected users, test sign-ins and remove the exclusions. Verify successful MFA and continued legitimate business access. |
+
+**Testing tools:** Conditional Access What If, Entra sign-in logs, report-only mode and pilot groups.
+
+**Implementation workflow:** Validate → Test → Implement → Verify.
+
+**Rollback:** Restore the previous policy configuration if unacceptable operational disruption occurs, subject to security approval and appropriate compensating controls.
+
+## Deliverable 5 — CIO communication
+
+Our assessment has identified gaps in MFA coverage, presenting an opportunity to reduce our attack surface and strengthen our overall security posture. We have identified and prioritized risks and developed a remediation plan based on urgency and business impact. We will stage and validate changes to minimize operational disruption and maintain business continuity.
+
+## Bonus — Phishing-resistant MFA
+
+We recommend extending CA03 to the entire organization through a phased rollout, prioritizing privileged and high-risk users. Phishing-resistant MFA methods, such as passkeys and security keys, bind authentication to the legitimate website, making fraudulent sign-in pages and associated session theft significantly harder.
 
 *Fictional case study for professional development through Control + Alt + Defend. Not a production assessment.*
