@@ -101,13 +101,11 @@ Use a risk-based combination of immediate remediation for urgent security exposu
 
 ## Deliverable 5 — CIO communication
 
-No. Our assessment has identified significant gaps in MFA coverage, including 14 excluded accounts, an unjustified trusted hosting-provider IP range, and an unenforced legacy authentication policy.
+No. We found 14 excluded accounts, an unjustified hosting-provider IP range bypassing MFA, and an unenforced legacy authentication policy.
 
-Our immediate priorities are investigating the suspicious CEO sign-in, the legacy authentication attempts targeting 41 accounts, including a successful scanner service account sign-in, and the password-only Sales sign-in.
+**Today:** We are investigating a suspicious CEO sign-in, legacy password-spray attempts across 41 accounts (one succeeded on `svc-scanner`), and a password-only Sales sign-in.
 
-We will remove unjustified MFA exemptions, revoke trust in the hosting-provider IP range, and enforce legacy authentication restrictions after validating critical service dependencies.
-
-We will stage and validate changes based on urgency and business impact to minimize operational disruption, protect critical services, and maintain business continuity.
+**Next:** We will remove unjustified exclusions, revoke the rogue IP range, and enable legacy-auth blocking in stages once printer dependencies are validated—closing the gaps without disrupting operations.
 
 ## Bonus — Phishing-resistant MFA
 
