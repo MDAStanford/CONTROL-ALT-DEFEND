@@ -1,15 +1,37 @@
 # Week 11 — IAM: The Sign-In Rules Nobody Checked
 
-**Organization:** Northwind Health (simulated case study)  
-**Scenario date:** December 21, 2026  
-**Last updated:** December 25, 2026  
-**Status:** Complete — all five deliverables and bonus.
+**Organization:** Northwind Health (simulated case study) · **Scenario date:** December 21, 2026 · **Last updated:** December 26, 2026
 
-## Deliverable 1 — Conditional Access gap assessment
+**Type:** Fictional case study for professional development through Control + Alt + Defend; not a production assessment.
+
+## Executive summary
+
+The assessment found material gaps in Northwind Health's Conditional Access coverage. MFA is not consistently enforced: policy exclusions, trusted network locations and report-only or disabled policies leave exposure across user, service and privileged accounts. The evidence supports urgent investigation and controlled remediation; it does **not** establish that any account was compromised.
+
+| Assessment area | Current assessment |
+|---|---|
+| Excluded accounts | 5 High, 7 Medium and 2 Low concern. The two emergency access accounts are accepted in principle; their safeguards still need validation. |
+| Conditional Access policies | 4 High and 2 Medium. Findings overlap with account and location exposures and should not be counted as separate incidents. |
+| Sign-in evidence | S1, S2, S3 and S5 merit prompt investigation or remediation. S4 and S6 warrant follow-up, but not immediate incident response on the evidence supplied. |
+
+### Decisions and priorities
+
+1. **Investigate the highest-concern sign-ins first.** Verify the CEO sign-in (S1) through a trusted channel, investigate the legacy-authentication activity and successful `svc-scanner` sign-in (S2), and validate the Sales password-only sign-in (S3). Preserve relevant logs; contain access if unauthorized activity is indicated.
+2. **Close demonstrated MFA bypasses.** Validate the office sign-in without MFA (S5), then remove the office network's MFA bypass through a tested policy change. Validate MFA enrollment and suitable methods before removing the CEO and Sales exclusions.
+3. **Reduce privileged and legacy-authentication exposure.** Extend phishing-resistant MFA to the seven privileged administrators outside CA03's current scope. Pilot CA02 enforcement only after identifying and testing scanner, printer and other service dependencies.
+4. **Govern exceptions and trusted locations.** Retain emergency access only with validated safeguards; narrow or remove other exclusions based on business need. Investigate and remove the vendor load-test range from trusted locations after impact testing.
+
+### Implementation approach
+
+Use **Validate → Test → Implement → Verify**. Start with evidence preservation and identity validation; pilot policy changes with affected users and service owners; verify intended authentication and business function. Roll back only for unacceptable operational disruption, with security approval and compensating controls. Do not automatically suspend active employees or block business-critical services without validating the evidence and impact.
+
+**Detailed evidence, disposition rationale, triage and change steps are in the appendices below.**
+
+## Appendix A — Conditional Access gap assessment
 
 The objective is to validate the claim that MFA is enforced everywhere and identify gaps without disrupting legitimate business operations. Ratings reflect the current evidence and remain subject to investigation. No compromise is presumed confirmed.
 
-### CA-Exclusions account assessment
+### Excluded-account assessment
 
 All 14 members are excluded from CA01 (MFA), CA04 (geographic controls) and CA05 (high-risk sign-in blocking).
 
@@ -57,7 +79,7 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 
 **Policy assessment complete:** 4 High and 2 Medium. CA06 was revised from High to Medium pending validation of compensating controls. Ratings reflect current evidence and may change if investigation reveals additional exposure. Account-level and policy-level findings describe overlapping exposures and should not be counted as independent incidents.
 
-## Deliverable 2 — Sign-in investigation and triage
+## Appendix B — Sign-in investigation and triage
 
 | Priority | Sign-in | Risk / urgency | Immediate response |
 |---|---|---|---|
@@ -70,7 +92,7 @@ All three locations bypass MFA under CA01 and count as allowed under CA04.
 
 S4 and S6 do not warrant immediate incident response based on the available evidence, although both warrant follow-up. No compromise is presumed confirmed.
 
-## Deliverable 3 — Exclusions done right
+## Appendix C — Exclusion disposition and governance
 
 | Accounts | Disposition | Replacement controls / justification |
 |---|---|---|
@@ -83,7 +105,7 @@ S4 and S6 do not warrant immediate incident response based on the available evid
 
 **Exclusion governance:** Every exception must have a documented business justification, designated owner, formal approval, minimum necessary scope, compensating controls, periodic review and an expiration date where applicable.
 
-## Deliverable 4 — Safe change plan
+## Appendix D — Safe change plan
 
 Use a risk-based combination of immediate remediation for urgent security exposures and phased implementation for changes affecting business-critical services.
 
@@ -99,12 +121,10 @@ Use a risk-based combination of immediate remediation for urgent security exposu
 
 **Rollback:** Restore the previous policy configuration if unacceptable operational disruption occurs, subject to security approval and appropriate compensating controls.
 
-## Deliverable 5 — CIO communication
+## Appendix E — Stakeholder-ready communication
 
 Our assessment has identified gaps in MFA coverage, presenting an opportunity to reduce our attack surface and strengthen our overall security posture. We have identified and prioritized risks and developed a remediation plan based on urgency and business impact. We will stage and validate changes to minimize operational disruption and maintain business continuity.
 
-## Bonus — Phishing-resistant MFA
+## Appendix F — Phishing-resistant MFA recommendation
 
 We recommend extending CA03 to the entire organization through a phased rollout, prioritizing privileged and high-risk users. Phishing-resistant MFA methods, such as passkeys and security keys, bind authentication to the legitimate website, making fraudulent sign-in pages and associated session theft significantly harder.
-
-*Fictional case study for professional development through Control + Alt + Defend. Not a production assessment.*
