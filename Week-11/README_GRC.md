@@ -1,54 +1,64 @@
 # GRC — What the Phishing Numbers Really Say
 
-**Status:** Work in progress — Deliverables 1 and 2 complete; Deliverables 3 and 4 in progress.
-
-**Scenario date:** 21 December 2026
+**Organization:** Northwind Health (simulated case study)  
+**Scenario date:** 21 December 2026  
+**Status:** Complete — all five deliverables and bonus.
 
 ## Deliverable 1 — Data analysis
 
-1. **Misleading vendor headline.** The reported 42% relative increase in clicks (12% to 17%, or five percentage points) is mathematically consistent with the rounded figures but does not establish that overall human risk increased. Q4 used a harder, business-relevant invoice lure. Password submission rose only one percentage point, from 4% to 5%; this alone does not warrant organization-wide escalation.
-2. **Positive security trends.** Simulation reporting increased from 11% to 40%, median time to first report fell from 47 to four minutes, and the approximate proportion of clickers submitting passwords declined from 50% to 30%. Real phishing reports increased from 22 to 88, and attacks first detected through staff reports increased from zero to three. These trends are encouraging but do not establish causation or prove that real attack volume declined.
-3. **Concentrated risk exposure.** Billing (30% click rate, 15% password submission) and Executives & Finance (25%, 12.5%) warrant targeted remediation. Billing processes approximately 400 clinic invoices monthly and uses push-notification MFA. Executive and finance accounts may carry significant business impact. Both groups are priorities; no definitive overall risk ranking is required.
+1. **The vendor headline needs context.** Clicks increased from 12% to 17% in Q4 — five percentage points, or approximately 42% relative to Q3. The maths is correct, but the figure alone does not show that overall human risk increased. Q4 used a harder, business-relevant invoice lure. Password submissions increased from 4% to 5%; that one-percentage-point increase does not, on its own, justify organization-wide escalation.
+2. **Employees are getting better at reporting.** Over the year, simulation reporting increased from 11% to 40%, and the median time to first report fell from 47 minutes to four. The approximate proportion of clickers who submitted a password fell from 50% to 30%. Real phishing reports increased from 22 to 88, and attacks first identified through staff reports increased from zero to three. These are encouraging signs, although they do not prove that the programme caused the improvements or that real attack volume fell.
+3. **Risk is concentrated in two groups.** Billing had a 30% click rate and 15% password submission rate; Executives & Finance had rates of 25% and 12.5%, respectively. Billing processes approximately 400 clinic invoices monthly and uses push-notification MFA. Executive and finance accounts may carry considerable business impact. Both groups warrant targeted remediation; the available data does not establish which presents the greater overall risk.
 
 ## Deliverable 2 — 2027 leadership metrics
 
 | KPI | Measurement | Desired trend |
 | --- | --- | --- |
-| Attack success rate | Simulated credential submissions as a percentage of recipients; separately, confirmed real-world compromises as a percentage of identified attempts, where measurable | Decrease |
-| Reporting rate | Percentage of simulation recipients reporting the message; real-world reporting participation measured separately where exposure is known | Increase |
-| Reporting time | Median time to first report, distinguishing simulations from real attacks where measurable | Decrease |
+| Attack success rate | Simulated credential submissions as a percentage of recipients. Track confirmed real-world compromises separately as a percentage of identified attempts, where measurable. | Decrease |
+| Reporting rate | Percentage of simulation recipients who report the message. Track real-world reporting separately where employee exposure is known. | Increase |
+| Reporting time | Median time to first report; distinguish simulations from real attacks where measurable. | Decrease |
 
-Attack volume remains a supporting operational metric. Click rate alone is misleading because clicking does not necessarily result in credential theft or compromise, simulation difficulty varies, and clicks do not measure reporting participation or detection speed. Real-world compromise figures are not supplied in the scenario.
+Attack volume remains a useful supporting metric. A click does not necessarily result in credential theft or a compromise. Simulation difficulty also varies, and clicks tell us nothing about how many employees report a suspicious email or how quickly they do so. The scenario does not provide confirmed real-world compromise figures.
 
 ## Deliverable 3 — CEO proposal
 
-**Working position — individual remediation plan pending.**
+I would not publicly name repeat clickers or introduce an automatic three-strikes policy. Reporting participation and detection speed have improved. A punitive approach could discourage employees from reporting mistakes, undermining an important detection capability.
 
-Reject public shaming and automatic three-strikes disciplinary action. Reporting participation and detection speed have improved; punitive measures could discourage employees from reporting mistakes and undermine this capability.
+Reward reporting and coach employees when mistakes occur. Use cross-functional teams for gamification rather than departmental competitions; the objective is to encourage participation and knowledge sharing, not to identify the worst-performing department.
 
-Reward reporting, coach mistakes and maintain accountability. Use cross-functional teams for gamification rather than departmental competitions to encourage participation, knowledge sharing and avoid scapegoating departments.
+Executives should participate and lead by example, with an agreed commitment to individual performance transparency across the organization. Individual employee results and corrective coaching remain confidential, while cross-functional results are aggregated. Authorized leadership should retain access to departmental risk analysis. Executive transparency must not become a vehicle for humiliation.
 
-Executives should participate and lead by example through an agreed commitment to individual performance transparency across the organization. Employee individual results and corrective coaching remain confidential; cross-functional team results are aggregated. Departmental risk analysis remains available to authorized leadership. Executive transparency should not become a mechanism for humiliation.
+### Individual remediation
 
-Specific interventions for the three repeat clickers: pending.
+| Repeat clicker | Confidential coaching focus |
+| --- | --- |
+| Billing | Fraudulent invoices and payment requests. |
+| Support | Customer impersonation and malicious links. |
+| Executive team | Targeted phishing, impersonation and exposure of high-impact accounts. |
+
+For all three employees, follow the coaching with targeted reassessment and documented improvement objectives. Monitor progress and reinforce reporting. Address deliberate noncompliance through established HR procedures, rather than automatically penalizing honest mistakes.
 
 ## Deliverable 4 — 2027 programme
 
-**Working decisions — four final changes pending.**
+1. **Billing-specific training.** Focus on fraudulent invoices and payment requests. Verify changes to payment instructions through an independent, trusted channel before authorizing payment.
+2. **Executives & Finance training.** Focus on targeted phishing, executive impersonation and fraudulent financial requests. Reinforce independent verification of sensitive requests.
+3. **Phishing-resistant MFA.** Prioritize FIDO2 security keys for Billing, Executives and Finance. Roll out the change in stages to minimize disruption and validate account recovery arrangements. FIDO2 reduces credential-phishing risk but cannot prevent fraudulent payment authorizations; independent verification is still necessary.
+4. **Cross-functional gamification.** Reward reporting, rapid detection and improvement. Keep individual failures confidential, and use aggregated team results to encourage participation rather than competition between departments.
 
-- Cross-functional gamification rather than department-based competition.
-- Preserve department-specific risk analysis and role-specific training.
-- Do not announce specific simulations in advance to employees.
-- Individual executive accountability as described in Deliverable 3.
-
-Department-specific interventions and technical control selection remain pending.
+Continue unannounced simulations, confidential individual coaching and department-specific risk analysis. Executives should participate in the programme and demonstrate the accountability described in Deliverable 3.
 
 ## Deliverable 5 — Executive response
 
-Pending analysis (120 words maximum).
+The 42% increase in clicks deserves a closer look, but it doesn't mean our human risk has increased. The Q4 simulation was more challenging, and password submissions rose from 4% to 5%. Over the year, reporting increased from 11% to 40%, and the median time to first report fell from 47 minutes to four.
+
+I recommend confidential coaching and reassessment rather than naming employees or introducing an automatic three-strikes policy.
+
+For 2027, prioritize role-specific training for Billing, Executives and Finance, deploy FIDO2 security keys, and reward reporting through cross-functional teams. Before renewing the vendor contract, agree on comparable simulations and track credential submissions, reporting participation and reporting time.
 
 ## Bonus — Simulation comparability
 
-Pending final analysis. Different simulation difficulty limits quarter-on-quarter comparisons.
+The quarterly simulations differed in difficulty, subject matter and business relevance, so the headline rates cannot be compared as though each test were identical.
+
+In 2027, establish a consistent baseline using comparable difficulty levels, attack types, measurement definitions and recipient populations. Introduce more demanding, role-specific simulations separately and assess them against comparable exercises. Keep simulations unannounced and explain material differences when reporting the results. This gives leadership a more reliable picture of progress without making the tests predictable.
 
 *Fictional cybersecurity training scenario; not a production assessment.*
