@@ -6,7 +6,7 @@
 
 ## Deliverable 1 — Data analysis
 
-1. **The vendor headline needs context.** Clicks increased from 12% to 17% in Q4 — five percentage points, or approximately 42% relative to Q3. The math is correct, but the figure alone does not show that overall human risk increased. Q4 used a harder, business-relevant invoice lure. Password submissions increased from 4% to 5%; that one-percentage-point increase does not, on its own, justify organization-wide escalation.
+1. **The vendor headline needs context.** Clicks increased from 12% to 17% in Q4 — five percentage points, or approximately 42% relative to Q3. The math is correct, but the figure alone does not show that overall human risk increased. Q4 used a harder, business-relevant invoice lure. Password submissions increased from 4% to 5%. With 120 recipients in each exercise, that would represent approximately one additional person (five to six, using the rounded rates). This alone does not justify organization-wide escalation.
 2. **Employees are getting better at reporting.** Over the year, simulation reporting increased from 11% to 40%, and the median time to first report fell from 47 minutes to four. The approximate proportion of clickers who submitted a password fell from 50% to 30%. Real phishing reports increased from 22 to 88, and attacks first identified through staff reports increased from zero to three. These are encouraging signs, although they do not prove that the program caused the improvements or that real attack volume fell.
 3. **Risk is concentrated in two groups.** Billing had a 30% click rate and 15% password submission rate; Executives & Finance had rates of 25% and 12.5%, respectively. Billing processes approximately 400 clinic invoices monthly and uses push-notification MFA. Executive and finance accounts may carry considerable business impact. Both groups warrant targeted remediation; the available data does not establish which presents the greater overall risk.
 
@@ -26,7 +26,7 @@ I would not publicly name repeat clickers or introduce an automatic three-strike
 
 Reward reporting and coach employees when mistakes occur. Use cross-functional teams for gamification rather than departmental competitions; the objective is to encourage participation and knowledge sharing, not to identify the worst-performing department.
 
-Executives should participate and lead by example, with an agreed commitment to individual performance transparency across the organization. Individual employee results and corrective coaching remain confidential, while cross-functional results are aggregated. Authorized leadership should retain access to departmental risk analysis. Executive transparency must not become a vehicle for humiliation.
+The program should have visible executive participation and sponsorship. Individual employee results and corrective coaching remain confidential, while cross-functional results are aggregated. Authorized leadership should retain access to departmental risk analysis.
 
 ### Individual remediation
 
@@ -51,12 +51,12 @@ The 42% increase in clicks deserves a closer look, but it doesn't mean our human
 
 I recommend confidential coaching and reassessment rather than naming employees or introducing an automatic three-strikes policy.
 
-For 2027, prioritize role-specific training for Billing, Executives and Finance, deploy FIDO2 security keys, and reward reporting through cross-functional teams. Before renewing the vendor contract, agree on comparable simulations and track credential submissions, reporting participation and reporting time.
+For 2027, prioritize role-specific training for Billing, Executives and Finance, deploy FIDO2 security keys, and reward reporting through cross-functional teams. Before the January 31, 2027 vendor renewal, agree on comparable simulations and track credential submissions, reporting participation and reporting time.
 
 ## Bonus — Simulation comparability
 
 The quarterly simulations differed in difficulty, subject matter and business relevance, so the headline rates cannot be compared as though each test were identical.
 
-In 2027, establish a consistent baseline using comparable difficulty levels, attack types, measurement definitions and recipient populations. Introduce more demanding, role-specific simulations separately and assess them against comparable exercises. Keep simulations unannounced and explain material differences when reporting the results. This gives leadership a more reliable picture of progress without making the tests predictable.
+Before the January 31, 2027 vendor renewal, agree on a consistent baseline for 2027 using comparable difficulty levels, attack types, measurement definitions and recipient populations. Introduce more demanding, role-specific simulations separately and assess them against comparable exercises. Keep simulations unannounced and explain material differences when reporting the results. This gives leadership a more reliable picture of progress without making the tests predictable.
 
 *Fictional cybersecurity training scenario; not a production assessment.*
