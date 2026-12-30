@@ -45,8 +45,6 @@ For all three employees, follow the coaching with targeted reassessment and docu
 3. **Phishing-resistant MFA.** Prioritize FIDO2 security keys for Billing, Executives and Finance. Roll out the change in stages to minimize disruption and validate account recovery arrangements. FIDO2 reduces credential-phishing risk but cannot prevent fraudulent payment authorizations; independent verification is still necessary.
 4. **Cross-functional gamification.** Reward reporting, rapid detection and improvement. Keep individual failures confidential, and use aggregated team results to encourage participation rather than competition between departments.
 
-Continue unannounced simulations, confidential individual coaching and department-specific risk analysis. Executives should participate in the program and demonstrate the accountability described in Deliverable 3.
-
 ## Deliverable 5 — Executive response
 
 The 42% increase in clicks deserves a closer look, but it doesn't mean our human risk has increased. The Q4 simulation was more challenging, and password submissions rose from 4% to 5%. Over the year, reporting increased from 11% to 40%, and the median time to first report fell from 47 minutes to four.
