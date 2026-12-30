@@ -4,6 +4,10 @@
 **Scenario date:** December 21, 2026  
 **Status:** Complete — all five deliverables and bonus.
 
+## Executive dashboard
+
+![Northwind Health phishing program, 2026 year-end review: quarterly outcomes, time to first report, and Q4 priority risk groups](phishing-program-dashboard.svg)
+
 ## Deliverable 1 — Data analysis
 
 1. **The vendor headline needs context.** Clicks increased from 12% to 17% in Q4 — five percentage points, or approximately 42% relative to Q3. The math is correct, but the figure alone does not show that overall human risk increased. Q4 used a harder, business-relevant invoice lure. Password submissions increased from 4% to 5%. With 120 recipients in each exercise, that would represent approximately one additional person (five to six, using the rounded rates). This alone does not justify organization-wide escalation.
